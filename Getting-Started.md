@@ -24,7 +24,7 @@ If you intend to develop a language on Parrot, install the necessary developer t
 
 ## Running Parrot
 
-Once you've installed Parrot, take it for a test drive. Create a file called `hello.pir'. `.pir` files 
+Once you've installed Parrot, take it for a test drive. Create a file called `hello.pir`. `.pir` files 
 contain Parrot Intermediate Representation (PIR) instructions or *opcodes*; Parrot's native low-level language that has some high-level features.
 
     # hello.pir
