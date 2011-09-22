@@ -16,7 +16,7 @@ For a complete list of all Parrot mailing lists, visit http://lists.parrot.org/m
 
 If you prefer interactive support and would rather speak to someone in real-time, consider joining the `#parrot` channel on irc.parrot.org. The channel is very active and usually involves several conversations at once. On average, there are around 90 developers hacking away on Parrot who are more than willing to give a helping hand. Our team of developers span the entire globe so chances are high that you can be helped during all hours of the day.
 
-Before joining `#parrot`, make sure you understand the standards of behavior described in the [[IRC Guideline]].
+Before joining `#parrot`, make sure you understand the standards of behavior described in the [[IRC Guidelines]].
 
 ## Other Resources
 
