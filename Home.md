@@ -10,7 +10,7 @@ The main website for news, downloads, release announcements, and other general i
 
 There are many ways to contribute to the Parrot project. Our community is full of talented and enthusiastic people who are always pleased to meet newcomers. No matter your area of interest or level of skill, chances are there's a job waiting just for you in the Parrot project!
 
-To start off, take a look at the [[Roles and Responsibilities]] page for information about the various roles and projects our community has to offer. Then, try looking at the [issue tracker](http://trac.parrot.org/parrot/report) to see where your help would be needed most. If you have a new idea or proposal, feel free to speak up on IRC (`#parrot` on irc.parrot.org) or [parrot-dev](http://lists.parrot.org/mailman/listinfo/parrot-dev). Lastly, make sure you read the [[Parrot Developer Guidelines]] for general information about contributing.
+To start off, take a look at the [[Roles and Responsibilities]] page for information about the various roles and occupations our community has to offer. You may also be interested in viewing the [[Projects]] page. Then, try looking at the [issue tracker](http://trac.parrot.org/parrot/report) to see where your help would be needed most. If you have a new idea or proposal, feel free to speak up on IRC (`#parrot` on irc.parrot.org) or [parrot-dev](http://lists.parrot.org/mailman/listinfo/parrot-dev). Lastly, make sure you read the [[Parrot Developer Guidelines]] for general information about contributing.
 
 We can't wait to meet you!
 
