@@ -3,7 +3,7 @@ In the interest of keeping our community a helpful and friendly place, we have d
 * Try to be a [catalyst](http://freenode.net/catalysts.shtml).
 * Be patient. Although someone may be available on the channel, they may not be physically present at their computer. Wait awhile for someone to speak before asking again or leaving.
 * Try not to stray too far off-topic. The `#parrot` channel is a workplace for Parrot developers and we'd like to keep it that way. We all have personalities though so it's okay to express yourself.
-* Keep criticism of other users to a private message with them. Don't publicly humiliate them and try to put yourself in their shoes.
+* Keep criticism of other users to a private message with them. Don't publicly humiliate them. Try to put yourself in their shoes.
 * Do not use text highlighting, messages all in upper-case, or repeat the same thing over and over. This behavior is very irritating and you will immediately be asked to stop.
 * Do not post large chunks of text. If you have a piece of code or a large log message you'd like to share, use our pastebin: [Nopaste](http://nopaste.snit.ch/).
 * If you are a channel operator, don't abuse your privileges. Always give a reason and warning before exercising them.
