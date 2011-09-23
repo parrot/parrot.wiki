@@ -10,7 +10,7 @@ More current information is also available at the [[New Parrot Developer Guide]]
 
 If you're ready to start hacking, an even better option is to use `git` to clone a local copy of the very latest version of the Parrot distribution. You can do so by running:
 
-    git clone http://github.com/parrot/parrot.git parrot
+    git clone git://github.com/parrot/parrot.git parrot
 
 Git clients are available for most modern operating systems. To see if your platform is supported, visit http://git-scm.com/.
 
