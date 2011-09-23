@@ -7,7 +7,7 @@ In the interest of keeping our community a helpful and friendly place, we have d
 * Do not use text highlighting, messages all in upper-case, or repeat the same thing over and over. This behavior is very irritating and you will immediately be asked to stop.
 * Do not post large chunks of text. If you have a piece of code or a large log message you'd like to share, use our pastebin: [Nopaste](http://nopaste.snit.ch/).
 * If you are a channel operator, don't abuse your privileges. Always give a reason and warning before exercising them.
-* Do not be provocative and deliberately start [flame wars](https://secure.wikimedia.org/wikipedia/en/wiki/Flame_war). There is no place for inflammatory and off-topic discussions in our community. We also do not tolerate [trolls](https://secure.wikimedia.org/wikipedia/en/wiki/Troll_%28Internet%29).
+* Do not be provocative or deliberately start [flame wars](https://secure.wikimedia.org/wikipedia/en/wiki/Flame_war). There is no place for inflammatory and off-topic discussions in our community. We also do not tolerate [trolls](https://secure.wikimedia.org/wikipedia/en/wiki/Troll_%28Internet%29).
 * Try not to patronize or be condescending to newcomers. Patience is a virtue.
 * Do not give malicious advice such as `rm -rf /`. If you see this being done, please step in or report it to a channel operator.
 * Do not use hate speech or slang pertaining to sexual orientation, religious affiliation, ethnicity, or any other potentially controversial topics such as politics. Discrimination in any way, shape, or form will not be tolerated and you will be asked not to come back.
