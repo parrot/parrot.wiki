@@ -16,7 +16,7 @@ Project sizes:
 </tr>
 
 <tr>
-<td><a href="https://github.com/parrot/parrot/wiki/Copying-Garbage-Collector">Compacting garbage collector</a></td>
+<td><a href="https://github.com/parrot/parrot/wiki/Copying-Garbage-Collector">Copying garbage collector</a></td>
 <td>Large</td>
 </tr>
 
