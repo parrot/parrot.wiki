@@ -42,6 +42,11 @@ Project sizes:
 </tr>
 
 <tr>
+<td><a href="https://github.com/parrot/parrot/wiki/IMCC-Tasklist">IMCC improvements</a></td>
+<td>Medium</td>
+</tr>
+
+<tr>
 <td>NFG</td>
 <td>Medium</td>
 <td>Add NFG string normalization form (partially completed in a GSoC 2010 project).</td>
