@@ -66,7 +66,7 @@ Project sizes:
 </tr>
 
 <tr>
-<td>Asynchronous I/O</td>
+<td><a href="https://github.com/parrot/parrot/wiki/IO-Improvements">I/O improvements</a></td>
 <td>Large</td>
 <td>Implement asynchronous I/O operations. May require threading improvements first.</td>
 </tr>
