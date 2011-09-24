@@ -26,7 +26,7 @@ Project sizes:
 </tr>
 
 <tr>
-<td>treeUnit</td>
+<td><a href="https://github.com/parrot/parrot/wiki/TreeUnit">TreeUnit</a></td>
 <td>Small</td>
 <td>Create a tree unit test language for PAST and POST.</td>
 </tr>
