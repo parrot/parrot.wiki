@@ -2,7 +2,7 @@ Welcome to the Parrot Wiki!
 
 This wiki is a workplace for Parrot developers and related languages, tools, and applications. If you aren't a developer and are just interested in using Parrot, please refer to [Parrot User Documentation](http://docs.parrot.org) or [[Getting Started]].
 
-If you wish to participate in the development of Parrot, the [[Parrot Developer FAQ]] is a good place to start.
+If you wish to participate in the development of Parrot, the [[Parrot Developer FAQ]] and the [[Overview]] are good places to start.
 
 The main website for news, downloads, release announcements, and other general information about Parrot is http://parrot.org.
 
