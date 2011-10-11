@@ -14,3 +14,7 @@ blank table
 |f     |        |        |         |         |      |     |     |      |     |      |
 |d     |        |        |         |         |      |     |     |      |     |      |
 |void* |        |        |         |         |      |     |     |      |     |      |
+
+todo:
+* hardware CPUs: x86 (done), x86_64, ARM, MIPS
+* VMs: CIL(?), JVM, NanoJit, GNU Lightning (these are done, just need to copy/paste from paper to wiki)
