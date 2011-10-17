@@ -1,22 +1,3 @@
-blank table
-
-|=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
-|c     |        |        |         |         |      |     |     |      |     |      |
-|uc    |        |        |         |         |      |     |     |      |     |      |
-|s     |        |        |         |         |      |     |     |      |     |      |
-|us    |        |        |         |         |      |     |     |      |     |      |
-|i     |        |        |         |         |      |     |     |      |     |      |
-|ui    |        |        |         |         |      |     |     |      |     |      |
-|l     |        |        |         |         |      |     |     |      |     |      |
-|ul    |        |        |         |         |      |     |     |      |     |      |
-|q     |        |        |         |         |      |     |     |      |     |      |
-|uq    |        |        |         |         |      |     |     |      |     |      |
-|f     |        |        |         |         |      |     |     |      |     |      |
-|d     |        |        |         |         |      |     |     |      |     |      |
-|void* |        |        |         |         |      |     |     |      |     |      |
-
-
-
 JVM - http://en.wikipedia.org/wiki/Java_bytecode_instruction_listings
 |=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
 |c     | x      |        |         |         |      |     |     |      |     |      |
@@ -48,6 +29,40 @@ NanoJit - https://developer.mozilla.org/En/Nanojit/LIR
 |d     | x      | x      | x       |         | x    | x   | x   | x    |  x  |      |
 |void* |        |        |         |         |      |     |     |      |     |      |
 
+
+
+GNU Lightning - http://www.gnu.org/software/lightning/manual/lightning.html#The-instruction-set
+|=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
+|c     | x      |  x     | x       |         |      |     | x   | x    |     |      |
+|uc    | x      |  x     | x       |         |      |     | x   | x    |     |      |
+|s     | x      |  x     | x       |         |      |     | x   | x    |     |      |
+|us    | x      |  x     | x       |         |      |     | x   | x    |     |      |
+|i     | x      |  x     | x       | x       | x    | x   | x   | x    |     |      |
+|ui    | x      |  x     | x       | x       | x    | x   | x   | x    |     |      |
+|l     | x      |  x     | x       | x       | x    | x   | x   | x    |     |      |
+|ul    | x      |  x     | x       | x       | x    | x   | x   | x    |     |      |
+|f     | x      |  x     | x       |         | x    | x   | x   | x    |     |      |
+|d     | x      |  x     | x       |         | x    | x   | x   | x    |     |      |
+|void* | x      |  x     | x       |         | x    | x   | x   | x    |     |      |
+
+
+
+blank table
+
+|=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
+|c     |        |        |         |         |      |     |     |      |     |      |
+|uc    |        |        |         |         |      |     |     |      |     |      |
+|s     |        |        |         |         |      |     |     |      |     |      |
+|us    |        |        |         |         |      |     |     |      |     |      |
+|i     |        |        |         |         |      |     |     |      |     |      |
+|ui    |        |        |         |         |      |     |     |      |     |      |
+|l     |        |        |         |         |      |     |     |      |     |      |
+|ul    |        |        |         |         |      |     |     |      |     |      |
+|q     |        |        |         |         |      |     |     |      |     |      |
+|uq    |        |        |         |         |      |     |     |      |     |      |
+|f     |        |        |         |         |      |     |     |      |     |      |
+|d     |        |        |         |         |      |     |     |      |     |      |
+|void* |        |        |         |         |      |     |     |      |     |      |
 
 todo:
 * hardware CPUs: x86 (done), x86_64, ARM, MIPS
