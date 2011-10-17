@@ -15,6 +15,24 @@ blank table
 |d     |        |        |         |         |      |     |     |      |     |      |
 |void* |        |        |         |         |      |     |     |      |     |      |
 
+JVM - http://en.wikipedia.org/wiki/Java_bytecode_instruction_listings
+
+|=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
+|c     | x      |        |         |         |      |     |     |      |     |      |
+|uc    |        |        |         |         |      |     |     |      |     |      |
+|s     | x      |        |         |         |      |     |     |      |     |      |
+|us    |        |        |         |         |      |     |     |      |     |      |
+|i     | x      | x      | x       |  x      |      |     | x   |      |     |      |
+|ui    |        |        |         |         |      |     |     |      |     |      |
+|l     | x      | x      | x       |  x      | x    | x   | x   |      |     |      |
+|ul    |        |        |         |         |      |     |     |      |     |      |
+|q     |        |        |         |         |      |     |     |      |     |      |
+|uq    |        |        |         |         |      |     |     |      |     |      |
+|f     |  x     |  x     |  x      |         | x    |  x  | x   |      |     |      |
+|d     |  x     |  x     |  x      |         | x    |  x  | x   |      |     |      |
+|void* |  x     |  x     |         |         |      |     | x   |      |     |      |
+
+
 todo:
 * hardware CPUs: x86 (done), x86_64, ARM, MIPS
 * VMs: CIL(?), JVM, NanoJit, GNU Lightning (these are done, just need to copy/paste from paper to wiki)
