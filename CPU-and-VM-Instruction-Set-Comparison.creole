@@ -15,8 +15,9 @@ blank table
 |d     |        |        |         |         |      |     |     |      |     |      |
 |void* |        |        |         |         |      |     |     |      |     |      |
 
-JVM - http://en.wikipedia.org/wiki/Java_bytecode_instruction_listings
 
+
+JVM - http://en.wikipedia.org/wiki/Java_bytecode_instruction_listings
 |=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
 |c     | x      |        |         |         |      |     |     |      |     |      |
 |uc    |        |        |         |         |      |     |     |      |     |      |
@@ -31,6 +32,21 @@ JVM - http://en.wikipedia.org/wiki/Java_bytecode_instruction_listings
 |f     |  x     |  x     |  x      |         | x    |  x  | x   |      |     |      |
 |d     |  x     |  x     |  x      |         | x    |  x  | x   |      |     |      |
 |void* |  x     |  x     |         |         |      |     | x   |      |     |      |
+
+
+NanoJit - https://developer.mozilla.org/En/Nanojit/LIR
+|=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
+|c     | x      | x      |         |         |      |     |     |      |     |      |
+|uc    | x      | x      |         |         |      |     |     |      |     |      |
+|s     | x      | x      |         |         |      |     |     |      |     |      |
+|us    | x      | x      |         |         |      |     |     |      |     |      |
+|i     | x      | x      | x       |  x      | x    |  x  | x   | x    |  x  |  x   |
+|ui    | x      |        | x       |  x      |      |  x  |     |      |     |      |
+|q     | x      | x      | x       |  x      | x    |  x  | x   | x    |  x  |  x   |
+|uq    | x      |        | x       |         |      |  x  |     |      |     |      |
+|f     | x      | x      | x       |         |      |     |     |      |     |      |
+|d     | x      | x      | x       |         | x    | x   | x   | x    |  x  |      |
+|void* |        |        |         |         |      |     |     |      |     |      |
 
 
 todo:
