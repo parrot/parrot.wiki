@@ -1,3 +1,24 @@
+
+
+x86 - https://en.wikipedia.org/wiki/X86_instruction_listings
+
+|=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
+|c     | x      | x      | x       | x       | x    | x   |     |      |     |      |
+|uc    |        |        | x       |         |      |     |     |      |     |      |
+|s     | x      | x      | x       | x       | x    | x   |     |      |     |      |
+|us    |        |        | x       |         |      |     |     |      |     |      |
+|i     | x      | x      | x       | x       | x    | x   |     |      |     |      |
+|ui    |        |        | x       |         |      |     |     |      |     |      |
+|l     |        |        |         |         |      |     |     |      |     |      |
+|ul    |        |        |         |         |      |     |     |      |     |      |
+|q     |        |        |         |         |      |     |     |      |     |      |
+|uq    |        |        |         |         |      |     |     |      |     |      |
+|f     |        |        |         |         |      |     |     |      |     |      |
+|d     |        |        |         |         |      |     |     |      |     |      |
+|void* |        |        |         |         |      |     |     |      |     |      |v
+
+
+
 JVM - http://en.wikipedia.org/wiki/Java_bytecode_instruction_listings
 |=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
 |c     | x      |        |         |         |      |     |     |      |     |      |
