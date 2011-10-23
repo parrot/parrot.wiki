@@ -1,4 +1,13 @@
 
+types explanation:
+c/uc - signed/unsigned 8-bit character
+s/us - signed/unsigned 16-bit short int
+i/ui - signed/unsigned 32-bit int
+l/ul - signed/unsigned 64-bit long int
+q/uq - signed/unsigned 128-bit quad int
+f    - 32-bit single-precision floating point number
+d    - 64-bit double-precision floating point number
+v*   - pointer type
 
 x86 - https://en.wikipedia.org/wiki/X86_instruction_listings
 
@@ -15,7 +24,7 @@ x86 - https://en.wikipedia.org/wiki/X86_instruction_listings
 |uq    |        |        |         |         |      |     |     |      |     |      |
 |f     |        |        |         |         |      |     |     |      |     |      |
 |d     |        |        |         |         |      |     |     |      |     |      |
-|void* |        |        |         |         |      |     |     |      |     |      |v
+|void* |        |        |         |         |      |     |     |      |     |      |
 
 
 
