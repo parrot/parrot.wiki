@@ -19,7 +19,7 @@ x86 - https://en.wikipedia.org/wiki/X86_instruction_listings
 
 
 
-JVM - http://en.wikipedia.org/wiki/Java_bytecode_instruction_listings
+(finished) JVM - http://en.wikipedia.org/wiki/Java_bytecode_instruction_listings
 |=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
 |c     | x      |        |         |         |      |     |     |      |     |      |
 |uc    |        |        |         |         |      |     |     |      |     |      |
@@ -36,7 +36,7 @@ JVM - http://en.wikipedia.org/wiki/Java_bytecode_instruction_listings
 |void* |  x     |  x     |         |         |      |     | x   |      |     |      |
 
 
-NanoJit - https://developer.mozilla.org/En/Nanojit/LIR
+(finished) NanoJit - https://developer.mozilla.org/En/Nanojit/LIR
 |=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
 |c     | x      | x      |         |         |      |     |     |      |     |      |
 |uc    | x      | x      |         |         |      |     |     |      |     |      |
@@ -52,7 +52,7 @@ NanoJit - https://developer.mozilla.org/En/Nanojit/LIR
 
 
 
-GNU Lightning - http://www.gnu.org/software/lightning/manual/lightning.html#The-instruction-set
+(finished) GNU Lightning - http://www.gnu.org/software/lightning/manual/lightning.html#The-instruction-set
 |=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
 |c     | x      |  x     | x       |         |      |     | x   | x    |     |      |
 |uc    | x      |  x     | x       |         |      |     | x   | x    |     |      |
