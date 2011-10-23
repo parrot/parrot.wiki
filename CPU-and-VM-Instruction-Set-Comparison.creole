@@ -21,8 +21,9 @@ call - the architecture can use this type as an argument to a function call
 imm - this type can be used as an immediate value
 ovfl - this type can be used in overflow-detecting math ops
 
-x86 - https://en.wikipedia.org/wiki/X86_instruction_listings
 
+
+(unfinished) x86 - https://en.wikipedia.org/wiki/X86_instruction_listings
 |=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
 |c     | x      | x      | x       | x       | x    | x   |     |      |     |      |
 |uc    |        |        | x       |         |      |     |     |      |     |      |
