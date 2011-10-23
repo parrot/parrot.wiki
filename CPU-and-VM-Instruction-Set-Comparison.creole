@@ -9,6 +9,18 @@ f    - 32-bit single-precision floating point number
 d    - 64-bit double-precision floating point number
 v*   - pointer type
 
+values explanation:
+exists - the architecture has some concept of this type
+ld/sto - the architecture can load and store these types to/from memory
+convert - the architecture can convert to/from this type
+bitwise - the architecture can perform bitwise ops on this type
+math - the architecture can perform simple math on this type
+cmp - the architecture can perform comparisons between this type
+ret - the architecture can use this type as a return value from a function call
+call - the architecture can use this type as an argument to a function call
+imm - this type can be used as an immediate value
+ovfl - this type can be used in overflow-detecting math ops
+
 x86 - https://en.wikipedia.org/wiki/X86_instruction_listings
 
 |=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
