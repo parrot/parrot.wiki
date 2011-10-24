@@ -41,6 +41,61 @@ ovfl - this type can be used in overflow-detecting math ops
 
 
 
+(unfinished) x86_64
+|=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
+|c     |        |        |         |         |      |     |     |      |     |      |
+|uc    |        |        |         |         |      |     |     |      |     |      |
+|s     |        |        |         |         |      |     |     |      |     |      |
+|us    |        |        |         |         |      |     |     |      |     |      |
+|i     |        |        |         |         |      |     |     |      |     |      |
+|ui    |        |        |         |         |      |     |     |      |     |      |
+|l     |        |        |         |         |      |     |     |      |     |      |
+|ul    |        |        |         |         |      |     |     |      |     |      |
+|q     |        |        |         |         |      |     |     |      |     |      |
+|uq    |        |        |         |         |      |     |     |      |     |      |
+|f     |        |        |         |         |      |     |     |      |     |      |
+|d     |        |        |         |         |      |     |     |      |     |      |
+|void* |        |        |         |         |      |     |     |      |     |      |
+
+
+
+(unfinished) ARM
+|=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
+|c     |        |        |         |         |      |     |     |      |     |      |
+|uc    |        |        |         |         |      |     |     |      |     |      |
+|s     |        |        |         |         |      |     |     |      |     |      |
+|us    |        |        |         |         |      |     |     |      |     |      |
+|i     |        |        |         |         |      |     |     |      |     |      |
+|ui    |        |        |         |         |      |     |     |      |     |      |
+|l     |        |        |         |         |      |     |     |      |     |      |
+|ul    |        |        |         |         |      |     |     |      |     |      |
+|q     |        |        |         |         |      |     |     |      |     |      |
+|uq    |        |        |         |         |      |     |     |      |     |      |
+|f     |        |        |         |         |      |     |     |      |     |      |
+|d     |        |        |         |         |      |     |     |      |     |      |
+|void* |        |        |         |         |      |     |     |      |     |      |
+
+
+
+(unfinished) MIPS
+|=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
+|c     |        |        |         |         |      |     |     |      |     |      |
+|uc    |        |        |         |         |      |     |     |      |     |      |
+|s     |        |        |         |         |      |     |     |      |     |      |
+|us    |        |        |         |         |      |     |     |      |     |      |
+|i     |        |        |         |         |      |     |     |      |     |      |
+|ui    |        |        |         |         |      |     |     |      |     |      |
+|l     |        |        |         |         |      |     |     |      |     |      |
+|ul    |        |        |         |         |      |     |     |      |     |      |
+|q     |        |        |         |         |      |     |     |      |     |      |
+|uq    |        |        |         |         |      |     |     |      |     |      |
+|f     |        |        |         |         |      |     |     |      |     |      |
+|d     |        |        |         |         |      |     |     |      |     |      |
+|void* |        |        |         |         |      |     |     |      |     |      |
+
+
+
+
 (finished) JVM - http://en.wikipedia.org/wiki/Java_bytecode_instruction_listings
 |=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
 |c     | x      |        |         |         |      |     |     |      |     |      |
