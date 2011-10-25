@@ -35,8 +35,8 @@ ovfl - this type can be used in overflow-detecting math ops
 |ul    |        |        |         |         |      |     |     |      |     |      |
 |q     |        |        |         |         |      |     |     |      |     |      |
 |uq    |        |        |         |         |      |     |     |      |     |      |
-|f     |        |        |         |         |      |     |     |      |     |      |
-|d     |        |        |         |         |      |     |     |      |     |      |
+|f     | x      | x      | x       |         | x    |     |     |      |     |      |
+|d     | x      | x      | x       |         | x    |     |     |      |     |      |
 |void* |        |        |         |         |      |     |     |      |     |      |
 
 
