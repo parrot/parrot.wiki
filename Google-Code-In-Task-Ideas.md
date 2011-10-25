@@ -1,16 +1,16 @@
 This page lists detailed descriptions of tasks for [http://parrot.org Parrot Foundation] in Google Code-In 2010.
 
-=head1 What is Google Code-in?
+# What is Google Code-in?
 
 Following on from the success of the [http://code.google.com/soc Google Summer of Code™] program, Google is holding a contest for pre-university students (e.g., high school and secondary school students 13-18) called [http://code.google.com/opensource/gci/2010-11/index.html Google Code-In] with the aim of encouraging young people to participate in open source. We will work with open source organizations, each of whom will provide a list of tasks to be completed by student contestants. Tasks can be anything a project needs help with, from bug fixes to writing documentation to user experience research.
 
-=head1 What are the goals of this contest?
+# What are the goals of this contest?
 
 Google Code-in (GCI) is intended to help students who may have wanted to get involved in open source but didn't know where to start. By working through the tasks suggested by organizations, contestants will be given the opportunity to engage with the open source community and get involved. The participating open source projects gain the benefit of additional contributions to their project, often in important areas that may get overlooked for whatever reason.
 
 It is Google's not so secret hope that the student contestants of today will be long-term contributors to these and other open source projects in the future.
 
-=head1 Task Categories
+# Task Categories
 
 Tasks will typically fall into the following categories:
 
@@ -23,7 +23,7 @@ Tasks will typically fall into the following categories:
    7. Translation: Tasks related to localization
    8. User Interface: Tasks related to user experience research or user interface design and interaction
 
-=head1 How to Write a Task
+# How to Write a Task
 
 Please order the tasks in increasing difficulty, from 'easy', to 'medium', to 'difficult'
 
@@ -37,7 +37,7 @@ Please order the tasks in increasing difficulty, from 'easy', to 'medium', to 'd
 
  * Provide as many links and background information as possible.
 
-=head1 Task Template
+# Task Template
 
 Title: Name of the app/area and a short description of what the task entails
 
@@ -65,6 +65,6 @@ Potential Mentor: The person we should list as the "owner" of the task, who will
 
 [http://live.gnome.org/GoogleCodeIn/HowToWriteAGoodTask GNOME's How To Write a Good Task]
 
-=head1 Proposed tasks
+# Proposed tasks
 
 This must include at least 5 tasks in all of the 8 categories sorted by difficulty level.
