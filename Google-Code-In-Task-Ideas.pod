@@ -1,0 +1,73 @@
+This page lists detailed descriptions of tasks for [http://parrot.org Parrot Foundation] in Google Code-In 2010.
+
+'''1. What is Google Code-in?'''
+
+Following on from the success of the [http://code.google.com/soc Google Summer of Code™] program, Google is holding a contest for pre-university students (e.g., high school and secondary school students 13-18) called [http://code.google.com/opensource/gci/2010-11/index.html Google Code-In] with the aim of encouraging young people to participate in open source. We will work with open source organizations, each of whom will provide a list of tasks to be completed by student contestants. Tasks can be anything a project needs help with, from bug fixes to writing documentation to user experience research.
+
+'''2. What are the goals of this contest?'''
+
+Google Code-in (GCI) is intended to help students who may have wanted to get involved in open source but didn't know where to start. By working through the tasks suggested by organizations, contestants will be given the opportunity to engage with the open source community and get involved. The participating open source projects gain the benefit of additional contributions to their project, often in important areas that may get overlooked for whatever reason.
+
+It is Google's not so secret hope that the student contestants of today will be long-term contributors to these and other open source projects in the future.
+
+'''Task Categories'''
+
+Tasks will typically fall into the following categories:
+
+   1. Code: Tasks related to writing or refactoring code
+   2. Documentation: Tasks related to creating/editing documents
+   3. Outreach: Tasks related to community management and outreach/marketing
+   4. Quality Assurance: Tasks related to testing and ensuring code is of high quality
+   5. Research: Tasks related to studying a problem and recommending solutions
+   6. Training: Tasks related to helping others learn more
+   7. Translation: Tasks related to localization
+   8. User Interface: Tasks related to user experience research or user interface design and interaction
+
+== How to Write a Task ==
+
+'''Please order the tasks in increasing difficulty, from 'easy', to 'medium', to 'difficult' '''
+
+ * Give it a descriptive title.
+
+ * Explain any acronyms or slang that an outsider would not know.
+
+ * List potential mentors and give both a recommended and an optional background.
+
+ * Also give an estimate for roughly how long this task should take.
+
+ * Provide as many links and background information as possible.
+
+
+== Task Template ==
+
+
+Title: Name of the app/area and a short description of what the task entails
+
+Category: [see '''Task Categories''' above]
+
+Difficulty: (easy, medium, difficult)
+
+Estimated time: A "day" range of how long you think the task will take to complete.
+
+Task description: Consists of:
+
+    * An initial sentence or two that describes what the task entails and why a student would want to spend their time on it (emphasize importance to project, transferable skills...).
+    * Several sentences/bullets that provide more detail into the task: What approach should students use? What level of detail are you looking for?
+    * A sentence about the expected deliverables.
+
+Benefits: A short explanation of why this task is useful for the project. This should help motivate the students too.
+
+Requirements: A small list of skill requirements. This helps the students know if they might be able to complete the task, for example e.g. Git, programming languages, etc.
+
+Extra: (optional) A description of some extra action that the student can do if he's enjoying the task.
+
+Links: A list of links that should help the student start on this task.
+
+Potential Mentor: The person we should list as the "owner" of the task, who will monitor student submissions and give the final sign-off. This should be either you or someone who you've talked to about taking this on.
+
+[http://live.gnome.org/GoogleCodeIn/HowToWriteAGoodTask GNOME's How To Write a Good Task]
+
+= Proposed tasks =
+
+
+This must include at least 5 tasks in all of the 8 categories sorted by difficulty level.
