@@ -2,7 +2,7 @@ This page lists detailed descriptions of tasks for [http://parrot.org Parrot Fou
 
 # What is Google Code-in?
 
-Following on from the success of the [http://code.google.com/soc Google Summer of Code™] program, Google is holding a contest for pre-university students (e.g., high school and secondary school students 13-18) called [http://code.google.com/opensource/gci/2010-11/index.html Google Code-In] with the aim of encouraging young people to participate in open source. We will work with open source organizations, each of whom will provide a list of tasks to be completed by student contestants. Tasks can be anything a project needs help with, from bug fixes to writing documentation to user experience research.
+Following on from the success of the [Google Summer of Code™](http://code.google.com/soc) program, Google is holding a contest for pre-university students (e.g., high school and secondary school students 13-18) called [Google Code-In](http://code.google.com/opensource/gci/2010-11/index.html) with the aim of encouraging young people to participate in open source. We will work with open source organizations, each of whom will provide a list of tasks to be completed by student contestants. Tasks can be anything a project needs help with, from bug fixes to writing documentation to user experience research.
 
 # What are the goals of this contest?
 
@@ -63,7 +63,7 @@ Links: A list of links that should help the student start on this task.
 
 Potential Mentor: The person we should list as the "owner" of the task, who will monitor student submissions and give the final sign-off. This should be either you or someone who you've talked to about taking this on.
 
-[http://live.gnome.org/GoogleCodeIn/HowToWriteAGoodTask GNOME's How To Write a Good Task]
+[GNOME's How To Write a Good Task](http://live.gnome.org/GoogleCodeIn/HowToWriteAGoodTask)
 
 # Proposed tasks
 
