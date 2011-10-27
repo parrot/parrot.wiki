@@ -28,20 +28,16 @@ Tasks will typically fall into the following categories:
 Please order the tasks in increasing difficulty, from 'easy', to 'medium', to 'difficult'
 
  * Give it a descriptive title.
-
  * Explain any acronyms or slang that an outsider would not know.
-
  * List potential mentors and give both a recommended and an optional background.
-
  * Also give an estimate for roughly how long this task should take.
-
  * Provide as many links and background information as possible.
 
 # Task Template
 
 Title: Name of the app/area and a short description of what the task entails
 
-Category: [see '''Task Categories''' above]
+Category: [see **Task Categories** above]
 
 Difficulty: (easy, medium, difficult)
 
