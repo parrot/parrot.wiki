@@ -99,6 +99,8 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 * Research concurrency-related libraries for locking, data synchronization, and atomic operations
 
 ## Outreach
+* Design a promotional poster/sticker for the Parrot project
+* Give a talk about Parrot on local tech user group
 
 ## Training
 
