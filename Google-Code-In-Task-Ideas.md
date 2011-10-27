@@ -1,4 +1,4 @@
-This page lists detailed descriptions of tasks for [http://parrot.org Parrot Foundation] in Google Code-In 2010.
+This page lists detailed descriptions of tasks for [Parrot Foundation](http://parrot.org) in Google Code-In 2010.
 
 # What is Google Code-in?
 
