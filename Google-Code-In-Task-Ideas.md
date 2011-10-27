@@ -77,6 +77,7 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 * Document how to open tickets (on trac and on github) via email (http://trac.parrot.org/parrot/ticket/2108)
 * Move at least 2 chapters of Parrot Book to parrot.github.com
 * Copy Squaak tutorial to parrot.github.org (https://github.com/parrot/squaak-tutorial/tree/master/doc)
+* Add 5 complete code examples to the Winxed tutorial 9 (http://whiteknight.github.com/Rosella/winxed/index.html)
 
 ## Outreach
 
@@ -84,6 +85,7 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 
 * Rewrite ResizableIntegerArray tests in PIR or better (http://trac.parrot.org/parrot/ticket/1089)
 * Add 10 tests for Plumage (https://github.com/parrot/plumage)
+* Add 10 tests for Jaesop Stage 0 runtime (https://github.com/Whiteknight/jaesop)
 
 ## Research
 
