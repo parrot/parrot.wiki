@@ -76,6 +76,8 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 * Remove FileHandle.puts method (http://trac.parrot.org/parrot/ticket/2113)
 * Remove unused IMCC metadata directives (http://trac.parrot.org/parrot/ticket/2168)
 * Fix plan(0) in Test::More/Test::Builder (http://trac.parrot.org/parrot/ticket/1519)
+* Finish the Dancer code behind https://github.com/letolabs/app-parrot-create
+* Implement new features/write new tests for https://github.com/letolabs/parrot-libgit2 (large amount of potential work, can become 10-20 tasks)
 
 ## Documentation
 
@@ -107,3 +109,4 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 ## Translation
 
 ## User Interface
+* Create an attractive logo and a CSS style sheet for https://github.com/letolabs/app-parrot-create (can be two tasks)
