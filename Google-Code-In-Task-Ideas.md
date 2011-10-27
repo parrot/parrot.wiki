@@ -73,10 +73,13 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 ## Documentation
 
 * Document how to open tickets (on trac and on github) via email (http://trac.parrot.org/parrot/ticket/2108)
+* Move at least 2 chapters of Parrot Book to parrot.github.com
 
 ## Outreach
 
 ## Quality Assurance
+
+* Rewrite ResizableIntegerArray tests in PIR or better (http://trac.parrot.org/parrot/ticket/1089)
 
 ## Research
 
