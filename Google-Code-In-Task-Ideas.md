@@ -79,8 +79,6 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 * Copy Squaak tutorial to parrot.github.org (https://github.com/parrot/squaak-tutorial/tree/master/doc)
 * Add 5 complete code examples to the Winxed tutorial 9 (http://whiteknight.github.com/Rosella/winxed/index.html)
 
-## Outreach
-
 ## Quality Assurance
 
 * Rewrite ResizableIntegerArray tests in PIR or better (http://trac.parrot.org/parrot/ticket/1089)
@@ -92,6 +90,8 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 
 * Research concurrency-friendly garbage collection algorithms and suggest an algorithm for Parrot to pursue
 * Research concurrency-related libraries for locking, data synchronization, and atomic operations
+
+## Outreach
 
 ## Training
 
