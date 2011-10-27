@@ -91,6 +91,7 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 * Add 10 tests for Jaesop Stage 0 runtime (https://github.com/Whiteknight/jaesop)
 * Increase test coverage of src/embed/bytecode.cto at least 90%
 * Increase test coverage of src/pmc/packfileview.omc to at least 90%
+* Determine why -t4 flag does not work as expected (https://github.com/parrot/parrot/issues/183)
 
 ## Research
 
