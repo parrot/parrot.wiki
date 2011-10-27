@@ -64,3 +64,19 @@ Potential Mentor: The person we should list as the "owner" of the task, who will
 # Proposed tasks
 
 This must include at least 5 tasks in all of the 8 categories sorted by difficulty level.
+
+## Code
+
+## Documentation
+
+## Outreach
+
+## Quality Assurance
+
+## Research
+
+## Training
+
+## Translation
+
+## User Interface
