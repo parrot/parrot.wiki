@@ -90,6 +90,9 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 
 ## Research
 
+* Research concurrency-friendly garbage collection algorithms and suggest an algorithm for Parrot to pursue
+* Research concurrency-related libraries for locking, data synchronization, and atomic operations
+
 ## Training
 
 ## Translation
