@@ -72,6 +72,7 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 * Refactor Parrot_mmd_sort_candidates (http://trac.parrot.org/parrot/ticket/907)
 * Handle library load paths with '.' in the name (http://trac.parrot.org/parrot/ticket/850)
 * Remove dead dump-related code from compilers/imcc/debug.c
+* Implement a clone of the ls utility (with -a flag) using Rosella FileSystem
 
 ## Documentation
 
