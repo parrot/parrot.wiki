@@ -86,6 +86,7 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 * Rewrite ResizableIntegerArray tests in PIR or better (http://trac.parrot.org/parrot/ticket/1089)
 * Add 10 tests for Plumage (https://github.com/parrot/plumage)
 * Add 10 tests for Jaesop Stage 0 runtime (https://github.com/Whiteknight/jaesop)
+* Increase test coverage of src/embed/bytecode.cto at least 90%
 
 ## Research
 
