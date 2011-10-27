@@ -70,17 +70,20 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 * Remove the new_s and new_s_i opcodes (http://trac.parrot.org/parrot/ticket/2111)
 * Move Complex PMC to dynpmc
 * Refactor Parrot_mmd_sort_candidates (http://trac.parrot.org/parrot/ticket/907)
+* Handle library load paths with '.' in the name (http://trac.parrot.org/parrot/ticket/850)
 
 ## Documentation
 
 * Document how to open tickets (on trac and on github) via email (http://trac.parrot.org/parrot/ticket/2108)
 * Move at least 2 chapters of Parrot Book to parrot.github.com
+* Copy Squaak tutorial to parrot.github.org (https://github.com/parrot/squaak-tutorial/tree/master/doc)
 
 ## Outreach
 
 ## Quality Assurance
 
 * Rewrite ResizableIntegerArray tests in PIR or better (http://trac.parrot.org/parrot/ticket/1089)
+* Add 10 tests for Plumage (https://github.com/parrot/plumage)
 
 ## Research
 
