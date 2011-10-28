@@ -84,7 +84,7 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 * Document how to open tickets (on trac and on github) via email (http://trac.parrot.org/parrot/ticket/2108)
 * Move at least 2 chapters of Parrot Book to parrot.github.com
 * Copy Squaak tutorial to parrot.github.org (https://github.com/parrot/squaak-tutorial/tree/master/doc)
-* Add 5 complete code examples to the Winxed tutorial 9 (http://whiteknight.github.com/Rosella/winxed/index.html)
+* Add 5 complete code examples to the Winxed tutorial (http://whiteknight.github.com/Rosella/winxed/index.html)
 
 ## Quality Assurance
 
@@ -99,6 +99,7 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 
 * Research concurrency-friendly garbage collection algorithms and suggest an algorithm for Parrot to pursue
 * Research concurrency-related libraries for locking, data synchronization, and atomic operations
+* Research atomic operation built-ins for common compilers (msvc, gcc/g++, llvm/clang, icc)
 
 ## Outreach
 * Design a promotional poster/sticker for the Parrot project
