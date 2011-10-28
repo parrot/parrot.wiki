@@ -110,5 +110,6 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 
 ## User Interface
 
-* Create an attractive logo and a CSS style sheet for https://github.com/letolabs/app-parrot-create (can be two tasks)
+* Create an attractive logo for https://github.com/letolabs/app-parrot-create
+* Create an attractive CSS style sheet for https://github.com/letolabs/app-parrot-create
 * Modify pod-to-html documents generator to also output markup suitable for use with github pages (POD with yaml frontmatter, etc)
