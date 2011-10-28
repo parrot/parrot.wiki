@@ -113,6 +113,32 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 
 ## User Interface
 
+Title: Create graphics for App::Parrot::Create webapp
+
+Category: User Interface
+
+Difficulty: medium
+
+Estimated time: 3 days
+
+Task description:
+
+Create an attractive logo for a Parrot website which will be a web interface
+that makes it simple to create new programming languages with Parrot. The image
+should be friendly and exciting.
+
+Benefits: Currently we have a script to generate new languages, but it is not
+possible to create new languages via a web browser, which will significantly
+reduce the barriers for creating a language.
+
+Requirements: 
+
+Extra:
+
+Links: https://github.com/letolabs/app-parrot-create
+
+Potential Mentor: dukeleto
+
 * Create an attractive logo for https://github.com/letolabs/app-parrot-create
 * Create an attractive CSS style sheet for https://github.com/letolabs/app-parrot-create
 * Modify pod-to-html documents generator to also output markup suitable for use with github pages (POD with yaml frontmatter, etc)
