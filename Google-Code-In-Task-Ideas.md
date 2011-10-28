@@ -91,13 +91,14 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 * Rewrite ResizableIntegerArray tests in PIR or better (http://trac.parrot.org/parrot/ticket/1089)
 * Add 10 tests for Plumage (https://github.com/parrot/plumage)
 * Add 10 tests for Jaesop Stage 0 runtime (https://github.com/Whiteknight/jaesop)
-* Increase test coverage of src/embed/bytecode.cto at least 90%
-* Increase test coverage of src/pmc/packfileview.omc to at least 90%
+* Increase test coverage of src/embed/bytecode.c to at least 90%
+* Increase test coverage of src/pmc/packfileview.pmc to at least 90%
 * Determine why -t4 flag does not work as expected (https://github.com/parrot/parrot/issues/183)
 
 ## Research
 
 * Research concurrency-friendly garbage collection algorithms and suggest an algorithm for Parrot to pursue
+* Research the garbage collection algorithms in the new Go programming language.
 * Research concurrency-related libraries for locking, data synchronization, and atomic operations
 * Research atomic operation built-ins for common compilers (msvc, gcc/g++, llvm/clang, icc)
 
