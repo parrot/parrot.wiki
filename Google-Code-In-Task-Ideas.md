@@ -102,8 +102,9 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 * Research atomic operation built-ins for common compilers (msvc, gcc/g++, llvm/clang, icc)
 
 ## Outreach
-* Design a promotional poster/sticker for the Parrot project
-* Give a talk about Parrot on local tech user group
+* Design a promotional poster for the Parrot project
+* Design a promotional sticker for the Parrot project
+* Give a talk about Parrot at a local tech user group
 
 ## Training
 
