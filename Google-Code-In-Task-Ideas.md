@@ -105,9 +105,12 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 ## Outreach
 * Design a promotional poster for the Parrot project
 * Design a promotional sticker for the Parrot project
-* Give a talk about Parrot at a local tech user group
+* Give a talk about the Winxed programmign language at a local tech user group
+* Give a talk about Jaesop (Javascript on Parrot) at a local tech user group
 
 ## Training
+
+* Record a screencast that shows how to download a Parrot release from Github, unzip it, configure and compile it, and write a simple "Hello World" program in Winxed.
 
 ## Translation
 
