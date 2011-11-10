@@ -78,6 +78,7 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 * Fix plan(0) in Test::More/Test::Builder (https://github.com/parrot/parrot/issues/188)
 * Finish the Dancer code behind (https://github.com/letolabs/app-parrot-create)
 * Implement new features/write new tests for https://github.com/letolabs/parrot-libgit2 (large amount of potential work, can become 10-20 tasks)
+* Write bindings to the NaCL cryptography library http://nacl.cace-project.eu/box.html
 
 ## Documentation
 
@@ -85,6 +86,7 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 * Move at least 2 chapters of Parrot Book to parrot.github.com
 * Copy Squaak tutorial to parrot.github.org (https://github.com/parrot/squaak-tutorial/tree/master/doc)
 * Add 5 complete code examples to the Winxed tutorial (http://whiteknight.github.com/Rosella/winxed/index.html)
+* Document NaCL cryptography bindings with Github Pages
 
 ## Quality Assurance
 
