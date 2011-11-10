@@ -67,6 +67,7 @@ This must include at least 5 tasks in all of the 8 categories sorted by difficul
 
 ## Code
 
+* Add Rosella as a git submodule to parrot-libgit2
 * Remove the new_s and new_s_i opcodes (http://trac.parrot.org/parrot/ticket/2111)
 * Move Complex PMC to dynpmc
 * Refactor Parrot_mmd_sort_candidates (http://trac.parrot.org/parrot/ticket/907)
