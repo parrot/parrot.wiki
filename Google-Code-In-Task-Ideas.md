@@ -61,6 +61,10 @@ Potential Mentor: The person we should list as the "owner" of the task, who will
 
 [GNOME's How To Write a Good Task](http://live.gnome.org/GoogleCodeIn/HowToWriteAGoodTask)
 
+# Potential Mentors
+
+* Will "Coke" Coleda
+
 # Proposed tasks
 
 This must include at least 5 tasks in all of the 8 categories sorted by difficulty level.
