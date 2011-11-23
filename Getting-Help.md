@@ -23,8 +23,6 @@ Before joining `#parrot`, make sure you understand the standards of behavior des
 * Websites
   * http://parrot.org
   * http://docs.parrot.org
-  * http://en.wikibooks.org/wiki/Parrot_Virtual_Machine
-  * http://en.wikibooks.org/wiki/Parrot_Virtual_Machine/Squaak_Tutorial/Introduction
   * http://coolnamehere.com/geekery/parrot/learn/
   * http://www.tutorialspoint.com/parrot/
 
