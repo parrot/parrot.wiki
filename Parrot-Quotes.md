@@ -1,9 +1,14 @@
 This page documents some of the amusing things said in #parrot. It's not really useful, but it helps with -Ofun. Feel free to add your own quotes (preferably from #parrot or parrot-dev).
 
+<table>
+<tr>
 Whiteknight> i'm going to solve this issue if it kills me
 Whiteknight> and then I'm going to be all like "oh noes, it killz me! LOL"
+</tr>
 
+<tr>
 particle> don't touch that code! it worked yesterday. mostly.
+</tr>
 
 chromatic> Mac OS X will eventually provide a single header, called "oohshiny.h"
            with a single function called "NSPushCandyColoredButton()".
