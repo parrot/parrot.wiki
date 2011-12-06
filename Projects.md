@@ -105,6 +105,12 @@ Project sizes:
 <td>Large</td>
 <td>Create a LALR parser generator (similar to YACC/Bison) that runs on Parrot and generates pure PIR/PBC parsers.</td>
 </tr>
+
+<tr>
+<td>Parrot Documentation Revision</td>
+<td>Medium</td>
+<td>Complete revision of Parrot's Documentation Set.</td>
+</tr>
 </table>
 
 ## Compiler Projects
@@ -120,6 +126,12 @@ Project sizes:
 <td><b>Language</b></td>
 <td><b>Size</b></td>
 <td><b>Website</b></td>
+</tr>
+
+<tr>
+<td>Clojure</td>
+<td>Medium</td>
+<td><a href="http://http://clojure.org/">http://http://clojure.org/</a></td>
 </tr>
 
 <tr>
