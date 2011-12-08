@@ -190,10 +190,10 @@ This page documents some of the amusing things said in #parrot. It's not really 
 
 ***
 
-chromatic> svn: Working copy path 'docs/book/appb_patch_submission.pod' does not exist in repository
-chromatic> Joy.
-chromatic> That's almost enough to make me want to put on leather pants and let Git hit me in the 
-           head with a baseball bat again.
+    chromatic> svn: Working copy path 'docs/book/appb_patch_submission.pod' does not exist in repository
+    chromatic> Joy.
+    chromatic> That's almost enough to make me want to put on leather pants and let Git hit me in the
+               head with a baseball bat again.
 
 ***
 
