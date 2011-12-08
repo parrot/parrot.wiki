@@ -352,7 +352,7 @@ From Yapc10/PVMW:
 ***
 
     chromatic> Yes, they're tied together like two things tied together.
-       * Tene ties chromatic to chromatic.
+       * Tene  ties chromatic to chromatic.
     chromatic> I can defeat you with mitosis.
 
 ***
@@ -666,7 +666,7 @@ From Yapc10/PVMW:
 ***
 
     whiteknight> NotFound: just create that branch. Other people will benchmark and test it
-    NotFound> Every time I create a branch, Shiva kills a dinosaur.
+    NotFound>    Every time I create a branch, Shiva kills a dinosaur.
 
 ***
 
