@@ -686,8 +686,9 @@ From Yapc10/PVMW:
 
 ***
 
-whiteknight> pmc2c silently does something extremely stupid if you have a variable in a METHOD with the same name as an argument
-whiteknight> the fix is to light pmc2c on fire and run it over with my car
-nine> sounds like a sound solution to me  
+    whiteknight>  pmc2c silently does something extremely stupid if you have a
+                  variable in a METHOD with the same name as an argument
+    whiteknight>  the fix is to light pmc2c on fire and run it over with my car
+    nine>         sounds like a sound solution to me  
 
 ***
