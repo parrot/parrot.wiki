@@ -1,4 +1,4 @@
-This page documents some of the amusing things said in #parrot. It's not really useful, but it helps with -Ofun. Feel free to add your own quotes (preferably from #parrot or parrot-dev).
+This page documents some of the amusing things said in #parrot or #parrotsketch. It's not really useful, but it helps with -Ofun. Feel free to add your own quotes (preferably from #parrot or parrot-dev).
 
     Whiteknight> i'm going to solve this issue if it kills me <br>
     Whiteknight> and then I'm going to be all like "oh noes, it killz me! LOL"
@@ -683,3 +683,11 @@ From Yapc10/PVMW:
     whiteknight>  ah ah ah
     atrodo>       :)
     whiteknight>  thats TWO factoids in aloha that are false! ah ah ah
+
+***
+
+whiteknight> pmc2c silently does something extremely stupid if you have a variable in a METHOD with the same name as an argument
+whiteknight> the fix is to light pmc2c on fire and run it over with my car
+nine> sounds like a sound solution to me  
+
+***
