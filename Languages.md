@@ -26,6 +26,16 @@ However, we strongly encourage you to instead use Parrot's package manager: Plum
   </tr>
 
   <tr>
+    <td><a href="https://github.com/parrot/parrot/tree/master/examples/pir/befunge">befunge</a></td>
+    <td><a href="http://en.wikipedia.org/wiki/Befunge">Befunge-93</a></td>
+    <td>PIR/td>
+    <td>Parrot 3.3.0</td>
+    <td>1/1 (100%)</td>
+    <td>Semistable</td>
+    <td>Active</td>
+  </tr>
+
+  <tr>
     <td><a href="http://github.com/jnthn/blizkost/">Blizkost</a></td>
     <td><a href="http://www.perl.org/">Perl 5</a> on Parrot</td>
     <td>PIR</td>
