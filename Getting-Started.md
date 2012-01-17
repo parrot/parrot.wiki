@@ -52,3 +52,5 @@ Then run it as:
 which will print:
 
     No parrots were involved in an accident on the M1 today...
+
+For information on other languages available on Parrot, see the [Languages](/parrot/parrot/wiki/Languages) page.
