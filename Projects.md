@@ -113,10 +113,14 @@ Project sizes:
 </tr>
 
 <tr>
-<td>FastCGI Library</td>
-<td>Medium</td>
+<td>Web Services</td>
+<td>Medium/Large</td>
 <td>
-The modern way to connect programs to a web server is <a href="http://fastcgi.com">FastCGI</a>.  Once FastCGI is implemented, something akin to <a href="http://www.python.org/dev/peps/pep-0333/">WSGI</a>/<a href="http://rack.rubyforge.org/doc/SPEC.html">Rack</a>/<a href="http://plackperl.org/">Plack</a> could be written on top of it.
+This is actually a series of medium/large projects. <br />
+Step 1: Create a <a href="http://tools.ietf.org/html/rfc3875">CGI</a>, <a href="http://python.ca/scgi/protocol.txt">SCGI</a>, and/or <a href="http://fastcgi.com">FastCGI</a> library for Parrot.<br />
+Step 2: On top of that, create an easier interface like <a href="http://www.python.org/dev/peps/pep-0333/">WSGI</a>, <a href="http://rack.rubyforge.org/doc/SPEC.html">Rack</a>, or <a href="http://plackperl.org/">Plack</a> <br />
+Step 3: On top of that, create a dead simple framework like <a href="http://perldancer.org/">Dancer</a>, <a href="http://www.sinatrarb.com/">Sinatra</a>, or even <a href="http://rubyonrails.com">Rails</a> or <a href="http://www.catalystframework.org/">Catalyst</a><br />
+Step 4: World Domination
 </td>
 </table>
 
