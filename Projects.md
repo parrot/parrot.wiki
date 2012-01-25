@@ -111,6 +111,13 @@ Project sizes:
 <td>Medium</td>
 <td>Complete revision of Parrot's Documentation Set.</td>
 </tr>
+
+<tr>
+<td>FastCGI Library</td>
+<td>Medium</td>
+<td>
+The modern way to connect programs to a web server is <a href="http://fastcgi.com">FastCGI</a>.  Once FastCGI is implemented, something akin to <a href="http://www.python.org/dev/peps/pep-0333/">WSGI</a>/<a href="http://rack.rubyforge.org/doc/SPEC.html">Rack</a>/<a href="http://plackperl.org/">Plack</a> could be written on top of it.
+</td>
 </table>
 
 ## Compiler Projects
