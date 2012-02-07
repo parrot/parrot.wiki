@@ -122,6 +122,13 @@ Step 2: On top of that, create an easier interface like <a href="http://www.pyth
 Step 3: On top of that, create a dead simple framework like <a href="http://perldancer.org/">Dancer</a>, <a href="http://www.sinatrarb.com/">Sinatra</a>, or even <a href="http://rubyonrails.com">Rails</a> or <a href="http://www.catalystframework.org/">Catalyst</a><br />
 Step 4: World Domination
 </td>
+
+<tr>
+<td>Sandboxing</td>
+<td>Large</td>
+<td>Create a system to protect the system from untrusted scripts</td>
+</tr>
+
 </table>
 
 ## Compiler Projects
