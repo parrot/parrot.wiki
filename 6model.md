@@ -3,8 +3,8 @@
 * get PMCs to be 6model objects
 * hope Class and Object PMCs can go away by this point, or just turn them into simple things that delegate to 6model to give people more time to switch away. 
 
-> jnthn>Somewhere along the line, the methods/namespace relationship and the class registry need to go away.
+> jnthn>Somewhere along the line, the methods/namespace relationship and the class registry need to go away. </br>
 jnthn>I think the biggest mis-understanding at the moment is that people seem to think 6model is an
 implementation of a bunch of OO-ish stuff. In reality, it's a bunch of building blocks to let you build
-your language's view of OO.
+your language's view of OO.</br>
 jnthn>Well, the PMCs become real objects part is important too :)
