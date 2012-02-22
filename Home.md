@@ -1,4 +1,4 @@
-Welcome to the [Parrot Virtual Machine](http://parrot.org) Wiki! The latest release is [4.0.0](http://ftp.parrot.org/releases/stable/4.0.0/)
+Welcome to the [Parrot Virtual Machine](http://parrot.org) Wiki! The latest release is [4.1.0](http://ftp.parrot.org/releases/devel/4.1.0/)
 
 This wiki is a workplace for Parrot developers and related languages, tools, and applications. If you aren't a developer and are just interested in using Parrot, please refer to [Parrot User Documentation](http://docs.parrot.org) or [[Getting Started]].
 
