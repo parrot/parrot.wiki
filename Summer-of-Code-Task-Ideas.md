@@ -40,9 +40,31 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 
 ### PACT Control Flow Graph
 
-
 * **Difficulty:** 4/5
 * **Links of Interest:** https://github.com/parrot/PACT
 * **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
 * **Details:** Write a framework to allow a compiler to generate code without worrying about details such as register allocation or bytecode positions by instead generating a control flow graph that refers to variables by name and positions in code as references to blocks.  A solid understanding of compilers is required.  The desired target to compile the CFGs to is the PACT Bytecode Layer above.
 * **Expected Deliverables:** A set of classes that can represent a program as a control flow graph and compile it to the PACT Bytecode Layer mentioned above.
+
+
+
+### Integrate 6model into Core
+
+* **Difficulty:** 3-5/5
+* **Links of Interest:** https://github.com/perl6/nqp
+* **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
+* **Details:** This is listed as a varying difficulty task due to the broad scope.  The easier end of this idea is simply to have enough framework in Parrot that 6model objects can be built using only core Parrot.  The high end is to have the core use the 6model framework more natively.
+* **Expected Deliverables:** A branch, ready to merge to master, that adds the new "6model" object model to core Parrot.  Must include tests.
+
+
+
+
+### Replace libffi with dyncall
+
+* **Difficulty:** 4/5
+* **Links of Interest:**
+  * https://github.com/perl6/nqp
+  * http://dyncall.org/
+* **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
+* **Details:** dyncall is a library to make calling dynamic libraries simple across many platforms.  It is better supported on platforms like Win32 than libffi, and has been tested with NQP and Rakudo for some time.  A transparent replacement of the current FFI utilities with dyncall may be impossible, so a path for transition should be considered.
+* **Expected Deliverables:** &lt;UNKNOWN, Please list what the deliverables will be&gt;
