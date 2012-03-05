@@ -4,10 +4,10 @@ Note that these project ideas are only suggestions. Students may propose ideas w
 
 When adding a new idea or modifying one, try to follow the existing format. Here's a template that you can copy+paste to insert a new idea:
 
-### <New Project Idea (Copy this template)>
+### &lt;New Project Idea (Copy this template)&gt;
 
-* **Difficulty:** <UNKNOWN>
-* **Links of Interest:** <NONE, please add some>
-* **Possible Mentors:** <UNKNOWN, please volunteer!>
-* **Details:** <NONE, add details inline, or link to a page that has them>
-* **Expected Deliverables:** <UNKNOWN, Please list what the deliverables will be>
+* **Difficulty:** &lt;UNKNOWN&gt;
+* **Links of Interest:** &lt;NONE, please add some&gt;
+* **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
+* **Details:** &lt;NONE, add details inline, or link to a page that has them&gt;
+* **Expected Deliverables:** &lt;UNKNOWN, Please list what the deliverables will be&gt;
