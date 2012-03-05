@@ -4,6 +4,8 @@ Note that these project ideas are only suggestions. Students may propose ideas w
 
 When adding a new idea or modifying one, try to follow the existing format. Here's a template that you can copy+paste to insert a new idea:
 
+
+
 ### &lt;New Project Idea (Copy this template)&gt;
 
 * **Difficulty:** &lt;UNKNOWN&gt;
@@ -11,3 +13,36 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 * **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
 * **Details:** &lt;NONE, add details inline, or link to a page that has them&gt;
 * **Expected Deliverables:** &lt;UNKNOWN, Please list what the deliverables will be&gt;
+
+
+
+### PACT Bytecode Layer
+
+* **Difficulty:** 2/5
+* **Links of Interest:** 
+  * [Introspection, Disasembly and PACT (GSOC)](http://whiteknight.github.com/2012/02/21/gsoc_idea_pact.html)
+  * [PACT github](https://github.com/parrot/PACT)
+* **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
+* **Details:** In short, develop a set of classes that can be assembled to and disassembled from a Parrot ByteCode (PBC) file.  In detail, see the links above.  Note that some of the other ideas listen below refer to this task.
+* **Expected Deliverables:** A set of classes to represent a bytecode file and the infrastructure to convert to/from PBC files.
+
+
+
+### New Assembly Language
+
+* **Difficulty:** 3/5
+* **Links of Interest:** &lt;NONE, please add some&gt;
+* **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
+* **Details:** Write a replacement for PASM, implemented in Winxed.  The format should be extremely simple to parse and generate, and mirror the PBC format extremely closely.  This may be done in combination with the PACT Bytecode classes above.
+* **Expected Deliverables:** A complete compiler able to generate at least simple PBC files from the new assembly format.
+
+
+
+### PACT Control Flow Graph
+
+
+* **Difficulty:** 4/5
+* **Links of Interest:** https://github.com/parrot/PACT
+* **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
+* **Details:** Write a framework to allow a compiler to generate code without worrying about details such as register allocation or bytecode positions by instead generating a control flow graph that refers to variables by name and positions in code as references to blocks.  A solid understanding of compilers is required.  The desired target to compile the CFGs to is the PACT Bytecode Layer above.
+* **Expected Deliverables:** A set of classes that can represent a program as a control flow graph and compile it to the PACT Bytecode Layer mentioned above.
