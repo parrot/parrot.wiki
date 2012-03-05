@@ -6,8 +6,8 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 
 ### <New Project Idea (Copy this template)>
 
-**Difficulty:** <UNKNOWN>
-**Links of Interest:** <NONE, please add some>
-**Possible Mentors:** <UNKNOWN, please volunteer!>
-**Details:** <NONE, add details inline, or link to a page that has them>
-**Expected Deliverables:** <UNKNOWN, Please list what the deliverables will be>
+* **Difficulty:** <UNKNOWN>
+* **Links of Interest:** <NONE, please add some>
+* **Possible Mentors:** <UNKNOWN, please volunteer!>
+* **Details:** <NONE, add details inline, or link to a page that has them>
+* **Expected Deliverables:** <UNKNOWN, Please list what the deliverables will be>
