@@ -1,0 +1,1 @@
+Write about ideas for Google Summer of Code (GSOC) projects here. 
