@@ -10,6 +10,12 @@ A summary of what your project is and why it is important
 
 A more in-depth discussion of the project including as many technical specifics as may be available.
 
+### Relation to Parrot
+
+Tell how your project relates to the larger Parrot ecosystem, and how it benefits the Parrot community at large. Parrot is going to devote significant time and energy to mentoring your project. Try to explain what we get in return.
+
+Also, explain what bits of Parrot and it's library you are going to rely on. This helps make sure we don't make all sorts of breaking changes or other bad decisions with respect to these prerequisites in the months leading up to GSOC.
+
 ### Tools and Technologies Used
 
 A short listing of tools you plan to use: Build tools, documentation tools, unit testing libraries and tools, source control tools, etc.
