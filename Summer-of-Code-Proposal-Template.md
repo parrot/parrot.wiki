@@ -28,9 +28,13 @@ A list of things you plan to deliver as part of a successful project. This shoul
 
 A timeline of basic milestones, broken up by week. Each weekly milestone should include goals for code written, documentation and unit tests developed, and other deliverables. The student should be prepared to demonstrate weekly deliverables at a weekly status meeting with the mentor.
 
+### Your Personal Schedule
+
+If you're going to be taking a vacation or be otherwise absent for time over the summer please mention it here. Going on vacation for a week or two is fine. Disappearing with no explanation for a week or more is not acceptable. Describe your personal schedule too. Are you working? Are you taking summer courses? Do you have other obligations that require your time and attention? These are important to mention so that we can assess your timeline and your proposal. Be honest. Having prior commitments does not disqualify you, but being dishonest about the amount of time you have to devote to the program will.
+
 ### Allowances 
 
-The student should provide a short description of what will happen in the event that time is lost and milestones are missed. This should include a prioritized list of features that may be omitted in order to still deliver a working product by the final deadline
+The student should provide a short description of what will happen in the event that time is lost and milestones are missed. This should include a prioritized list of features that may be omitted in order to still deliver a working product by the final deadline. Give us a backup plan in case you start running behind.
 
 ### Additional Ideas
 
