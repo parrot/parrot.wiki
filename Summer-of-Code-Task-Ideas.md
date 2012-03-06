@@ -22,7 +22,7 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 * **Links of Interest:** 
   * [Introspection, Disasembly and PACT (GSOC)](http://whiteknight.github.com/2012/02/21/gsoc_idea_pact.html)
   * [PACT github](https://github.com/parrot/PACT)
-* **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
+* **Possible Mentors:** Whiteknight
 * **Details:** In short, develop a set of classes that can be assembled to and disassembled from a Parrot ByteCode (PBC) file.  In detail, see the links above.  Note that some of the other ideas listen below refer to this task.
 * **Expected Deliverables:** A set of classes to represent a bytecode file and the infrastructure to convert to/from PBC files.
 
@@ -32,7 +32,7 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 
 * **Difficulty:** 3/5
 * **Links of Interest:** &lt;NONE, please add some&gt;
-* **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
+* **Possible Mentors:** Whiteknight
 * **Details:** Write a replacement for PASM, implemented in Winxed.  The format should be extremely simple to parse and generate, and mirror the PBC format extremely closely.  This may be done in combination with the PACT Bytecode classes above.
 * **Expected Deliverables:** A complete compiler able to generate at least simple PBC files from the new assembly format.
 
@@ -52,19 +52,38 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 
 * **Difficulty:** 3-5/5
 * **Links of Interest:** https://github.com/perl6/nqp
-* **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
+* **Possible Mentors:** Whiteknight
 * **Details:** This is listed as a varying difficulty task due to the broad scope.  The easier end of this idea is simply to have enough framework in Parrot that 6model objects can be built using only core Parrot.  The high end is to have the core use the 6model framework more natively.
 * **Expected Deliverables:** A branch, ready to merge to master, that adds the new "6model" object model to core Parrot.  Must include tests.
 
 
 
 
-### Replace libffi with dyncall
+### Add dyncall support
 
 * **Difficulty:** 4/5
 * **Links of Interest:**
   * https://github.com/perl6/nqp
   * http://dyncall.org/
 * **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
-* **Details:** dyncall is a library to make calling dynamic libraries simple across many platforms.  It is better supported on platforms like Win32 than libffi, and has been tested with NQP and Rakudo for some time.  A transparent replacement of the current FFI utilities with dyncall may be impossible, so a path for transition should be considered.
+* **Details:** dyncall is a library to make calling dynamic libraries simple across many platforms.  It is better supported on platforms like Win32 than libffi, and has been tested with NQP and Rakudo for some time.  A transparent replacement of the current FFI utilities with dyncall may be impossible, so a path for transition should be considered. Otherwise, Parrot's native call system is pluggable and a version which uses dyncall may be able to be developed in parallel with the existing libffi bindings.
 * **Expected Deliverables:** &lt;UNKNOWN, Please list what the deliverables will be&gt;
+
+### Jaesop (JavaScript) Stage 1 Compiler and Runtime
+
+* **Difficulty:** 3/5
+* **Links of Interest:**
+  * http://whiteknight.github.com/2011/09/03/jaesop_stage_0_progress.html
+  * http://whiteknight.github.com/2012/02/15/gsoc_season_starting.html
+* **Possible Mentors:** Whiteknight
+* **Details:** Jaesop is a Javascript-on-Parrot compiler project that uses node.js to bootstrap the compiler infrastructure. The compiler itself is mostly written in JavaScript, with a bootstrapping "stage 0" to compile JS code into an intermediate form using the Parrot-friendly Winxed language. A "stage 1" of the compiler will use stage 0 to compile itself, the result being a compiler for JavaScript, written in Javascript, running on Parrot. Work to improve the runtime library of stage 0 to enable bootstrapping (especially improvements to the regexes and other built-in types) will be required.
+* **Expected Deliverables:** A working stage 1 compiler for (a subset of) JavaScript, which runs on Parrot.
+
+
+### LAPACK bindings for Parrot-Linear-Algebra
+
+* **Difficulty:** 2/5
+* **Links of Interest:** &lt;NONE, please add some&gt;
+* **Possible Mentors:** Whiteknight
+* **Details:** The Parrot-Linear-Algebra project (PLA) is a library for adding matrix and vector support to Parrot. It currently provides native matrix object types and bindings to the venerable BLAS library. BLAS primarily provides optimized implementations of matrix operations such as "Y = aX + b" and "A = BC + xD". For more complicated matrix operations such as calculating determinants and eigenvalues, transformations and decompositions and other operations of interest, the library LAPACK should be used. The goal for this task is to provide bindings to LAPACK either built-in to PLA or fully compatible with PLA.
+* **Expected Deliverables:** Working LAPACK bindings and example code showing eigenvalue/eigenvector calculations and at least one useful transformation or decomposition.
