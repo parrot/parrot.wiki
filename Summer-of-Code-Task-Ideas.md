@@ -73,6 +73,7 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 
 * **Difficulty:** 3/5
 * **Links of Interest:**
+  * https://github.com/Whiteknight/jaesop
   * http://whiteknight.github.com/2011/09/03/jaesop_stage_0_progress.html
   * http://whiteknight.github.com/2012/02/15/gsoc_season_starting.html
 * **Possible Mentors:** Whiteknight
@@ -83,7 +84,9 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 ### LAPACK bindings for Parrot-Linear-Algebra
 
 * **Difficulty:** 2/5
-* **Links of Interest:** &lt;NONE, please add some&gt;
+* **Links of Interest:** 
+  * https://github.com/Whiteknight/parrot-linear-algebra
+  * http://whiteknight.github.com/2010/06/22/blas_lapack_and_parrotlinearalgebra.html
 * **Possible Mentors:** Whiteknight
 * **Details:** The Parrot-Linear-Algebra project (PLA) is a library for adding matrix and vector support to Parrot. It currently provides native matrix object types and bindings to the venerable BLAS library. BLAS primarily provides optimized implementations of matrix operations such as "Y = aX + b" and "A = BC + xD". For more complicated matrix operations such as calculating determinants and eigenvalues, transformations and decompositions and other operations of interest, the library LAPACK should be used. The goal for this task is to provide bindings to LAPACK either built-in to PLA or fully compatible with PLA.
 * **Expected Deliverables:** Working LAPACK bindings and example code showing eigenvalue/eigenvector calculations and at least one useful transformation or decomposition.
