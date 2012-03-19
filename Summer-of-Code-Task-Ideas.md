@@ -101,7 +101,7 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 
 ### New Apache 2 ModParrot and ModRakudo
 
-* **Difficulty:** 3/5
+* **Difficulty:** 5/5
 * **Links of Interest:** &lt;NONE, please add some&gt;
 * **Possible Mentors:** Whiteknight
 * **Details:** An old project called ModParrot added an embedded Parrot interpreter to the Apache webserver, so that programs using Parrot could be run as handlers for web requests similar to PHP or ModPerl. This project has not been actively maintained and was never upgraded to use the modern Parrot embedding API. Either update the existing ModParrot to use the new embedding API for Parrot or create a new project from the ground up. The project should work on modern Apache variants and allow the execution of handlers from .pbc files in response to web requests. Configuration options should allow loading HLL compilers and executing HLL scripts as well.
