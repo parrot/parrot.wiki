@@ -692,3 +692,9 @@ From Yapc10/PVMW:
     nine>         sounds like a sound solution to me  
 
 ***
+    nine> Parrot_dt_get_datatype_enum? WTF?
+    whiteknight> it could be worse
+    nine> how? *g*
+    whiteknight> well, it could just randomly overwrite files in your directory and then segfau
+
+***
