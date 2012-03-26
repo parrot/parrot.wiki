@@ -106,3 +106,11 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 * **Possible Mentors:** Whiteknight
 * **Details:** An old project called ModParrot added an embedded Parrot interpreter to the Apache webserver, so that programs using Parrot could be run as handlers for web requests similar to PHP or ModPerl. This project has not been actively maintained and was never upgraded to use the modern Parrot embedding API. Either update the existing ModParrot to use the new embedding API for Parrot or create a new project from the ground up. The project should work on modern Apache variants and allow the execution of handlers from .pbc files in response to web requests. Configuration options should allow loading HLL compilers and executing HLL scripts as well.
 * **Expected Deliverables:** A working ModParrot or a new working ModParrot2 (or whatever you want to call it). A test suite, documentation, and at least one working example website runnable from localhost.
+
+### Create a Parrot Plugin
+
+* **Difficulty:** Variable
+* **Links of Interest:** &lt;NONE, please add some&gt;
+* **Possible Mentors:** Whiteknight
+* **Details:** Parrot has an embedding interface which allows the user to embed an instance of the Parrot interpreter into another program or utility. Currently, there are not too many examples of this interface in use. Embed Parrot into a popular application of your choice, either directly or as a plugin. A good plugin would embed a Parrot Interpreter and allow additional plugins to be written in any HLL that runs on Parrot and compiles to bytecode. Any plugin should make use of Parrot's key features such as dynamic bytecode loading, dynamic compilation, etc. For example, a Parrot plugin in a text editor might allow compilation and execution of code in the current buffer or code currently highlighted by the cursor. Difficulty depends on what program you choose to embed Parrot in, and what features you choose to expose.
+* **Expected Deliverables:** A working Parrot plugin for a popular existing application of your choice. Must include documentation and unit tests (where possible).
