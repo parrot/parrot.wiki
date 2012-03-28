@@ -114,3 +114,11 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 * **Possible Mentors:** Whiteknight
 * **Details:** Parrot has an embedding interface which allows the user to embed an instance of the Parrot interpreter into another program or utility. Currently, there are not too many examples of this interface in use. Embed Parrot into a popular application of your choice, either directly or as a plugin. A good plugin would embed a Parrot Interpreter and allow additional plugins to be written in any HLL that runs on Parrot and compiles to bytecode. Any plugin should make use of Parrot's key features such as dynamic bytecode loading, dynamic compilation, etc. For example, a Parrot plugin in a text editor might allow compilation and execution of code in the current buffer or code currently highlighted by the cursor. Difficulty depends on what program you choose to embed Parrot in, and what features you choose to expose.
 * **Expected Deliverables:** A working Parrot plugin for a popular existing application of your choice. Must include documentation and unit tests (where possible).
+
+### Security Sandboxing
+
+* **Difficulty:** 4/5
+* **Links of Interest:** &lt;NONE, please add some&gt;
+* **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
+* **Details:** Create a security sandboxing system for Parrot so that each sandbox can have separate security settings and limitations. Sandboxes should be able to be created, executed and destroyed without affecting the rest of the process. Each sandbox may have different load and search paths, access to a completely separate list of classes, limited permissions, and insulation from other parts of the system.
+* **Expected Deliverables:** &lt;UNKNOWN, Please list what the deliverables will be&gt;
