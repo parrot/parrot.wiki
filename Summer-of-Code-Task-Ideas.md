@@ -139,21 +139,21 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 * **Details: PL/Parrot embeds Parrot Virtual Machine into PostgreSQL. It was written before the new Parrot embed API was written, which has a much nicer interface. This project will consist of refactoring the PL/Parrot codebase to use the new API. In the process of converting to the new embed API, many bugs in PL/Parrot will be fixed, since PL/Parrot inherits many bugs from the old embed API.
 * **Expected Deliverables: A new implementation of PL/Parrot that uses the new embed API. The PL/Parrot and PL/Perl6 test suite should pass, more tests should be added, and developer docs should be written so that it is easier for other developers to contribute to PL/Parrot.
 
-GNU Scientific Library (GSL) bindings for Parrot
+### GNU Scientific Library (GSL) bindings for Parrot
 
-    Difficulty: <3/5>
-    Links of Interest:  http://www.gnu.org/software/gsl/  http://search.cpan.org/~leto/Math-GSL/
-    Possible Mentors: ?
-    Details: This project can be thought of as porting a subset Math::GSL to Parrot.
-    Expected Deliverables: There are many GSL subsystems, so this project should focus on binding to Special Function, Random Distributions and Cumulative Distribution Functions (CDFs), which have the simplest function signatures. Deliverables will be the implementation, examples, docs and tests. 
+* **Difficulty: <3/5>**
+* **Links of Interest:**  http://www.gnu.org/software/gsl/  http://search.cpan.org/~leto/Math-GSL/
+* **Possible Mentors:** ?
+* **Details:** This project can be thought of as porting a subset Math::GSL to Parrot.
+* **Expected Deliverables: **There are many GSL subsystems, so this project should focus on binding to Special Function, Random Distributions and Cumulative Distribution Functions (CDFs), which have the simplest function signatures. Deliverables will be the implementation, examples, docs and tests. 
 
 ### TapTinder
 
-* **Difficulty: 4/5
-* **Links of Interest:  dev.taptinder.org,  tt.taptinder.org,  #taptinder on freenode.org
-* **Possible Mentors: Michal Jurosz (mj41)
-* **Details: TapTinder is watching and  building Parrot and Rakudo projects. There is long  ToDo list so we are waiting for Perl 5 programmers. Dependency projects support is probably most wanted feature. Client-server protocol isn't finished yet. Watchdog and fork support on clients and reporting to mailing list are another tasks on our list.
-* **Expected Deliverables: Continuous integration (building, testing, reporting) for dependency projects. 
+* **Difficulty: 4/5**
+* **Links of Interest:**  dev.taptinder.org,  tt.taptinder.org,  #taptinder on freenode.org
+* **Possible Mentors:** Michal Jurosz (mj41)
+* **Details:** TapTinder is watching and  building Parrot and Rakudo projects. There is long  ToDo list so we are waiting for Perl 5 programmers. Dependency projects support is probably most wanted feature. Client-server protocol isn't finished yet. Watchdog and fork support on clients and reporting to mailing list are another tasks on our list.
+* **Expected Deliverables:** Continuous integration (building, testing, reporting) for dependency projects. 
 
 ### POD parser
 
