@@ -165,16 +165,16 @@ GNU Scientific Library (GSL) bindings for Parrot
 
 ### Parrot Backend for ANTLR
 
-* **Difficulty: 3/5
-* **Links of Interest: <NONE, please add some>
-* **Possible Mentors: <UNKNOWN, please volunteer!>
-* **Details: Create a new code generation backend for ANTLR to produce parsers which run on Parrot. Target languages can be any language which runs on Parrot, although lower-level languages are preferred for performance and portability (PIR, NQP, Winxed, etc). The backend should be able to create working code for the full range of ANTLR features.
-* **Expected Deliverables: An ANTLR code generating backend or plugin for ANTLR which "works". Includes all necessary unit tests, code examples, and documentation. 
+* **Difficulty: 3/5*
+* **Links of Interest:** <NONE, please add some>
+* **Possible Mentors:** <UNKNOWN, please volunteer!>
+* **Details:** Create a new code generation backend for ANTLR to produce parsers which run on Parrot. Target languages can be any language which runs on Parrot, although lower-level languages are preferred for performance and portability (PIR, NQP, Winxed, etc). The backend should be able to create working code for the full range of ANTLR features.
+* **Expected Deliverables:** An ANTLR code generating backend or plugin for ANTLR which "works". Includes all necessary unit tests, code examples, and documentation. 
 
-### Parrot in Apache
+#### Make Parrot Y2038 Ready
 
-* **Difficulty: 4/5
-* **Links of Interest: <NONE, please add some>
-* **Possible Mentors: <UNKNOWN, please volunteer!>
-* **Details: Implement a plugin for running Parrot code in an Apache 2.x webserver. The plugin may be a plugin module similar to the old mod_parrot project, it may be a FastCGI module, or anything that works and is portable and well-supported. The plugin should be able to execute raw PIR code and code running in one of Parrot's HLLs, including the ability to load Parrot extension libraries. Preference is for projects which work on newer Apache 2 releases over older Apache 1. Compatibility with the older line is nice but not a strict requirement.
-* **Expected Deliverables: The successful project will provide both the Apache plugin module, example code showing webpages generated using the plugin, a unit test suite and full user documentation. 
+* **Difficulty: <3/5>*
+* **Links of Interest:**  http://trac.parrot.org/parrot/ticket/505  http://search.cpan.org/~mschwern/Time-y2038-20100403/lib/Time/y2038.pm  https://github.com/schwern/y2038
+* **Possible Mentors:** Schwern?
+* **Details:** Make Parrot gracefully deal with dates in the far future, as well as past 2038. The date 2038 is important because that is when the unix epoch no longer will fit into a 32 bit integer.
+* **Expected Deliverables:** Intgrate Schwern's y2038 C headers into Parrot core, with documenation and tests.
