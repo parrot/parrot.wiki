@@ -125,11 +125,11 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 
 ### OpenCL bindings for Parrot
 
-* **Difficulty: <4/5>
-* **Links of Interest:  http://www.khronos.org/opencl/
-* **Possible Mentors: dukeleto
-* **Details: OpenCL is the first open, royalty-free standard for cross-platform and parallel programming, mostly for Graphical Processing Units (GPUs). Parrot would like bindings to OpenCL, which will allow high-performance computing from Parrot languages. This will have far-reaching potential for scientific computing, cryptography, number theory and any computationally intensive tasks.
-* **Expected Deliverables: OpenCL is a large standard, this GSoC project will be confined to providing the smallest set of bindings to OpenCL that can be built up. Most likely, access to integer calculations should be done. More details to follow. 
+* **Difficulty:** <4/5>
+* **Links of Interest:**  http://www.khronos.org/opencl/
+* **Possible Mentors:** dukeleto
+* **Details:** OpenCL is the first open, royalty-free standard for cross-platform and parallel programming, mostly for Graphical Processing Units (GPUs). Parrot would like bindings to OpenCL, which will allow high-performance computing from Parrot languages. This will have far-reaching potential for scientific computing, cryptography, number theory and any computationally intensive tasks.
+* **Expected Deliverables:** OpenCL is a large standard, this GSoC project will be confined to providing the smallest set of bindings to OpenCL that can be built up. Most likely, access to integer calculations should be done. More details to follow. 
 
 ### Refactor PL/Parrot to use the new Parrot Embed API
 
@@ -173,7 +173,7 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 
 #### Make Parrot Y2038 Ready
 
-* **Difficulty: <3/5>*
+* **Difficulty:** <3/5>
 * **Links of Interest:**  http://trac.parrot.org/parrot/ticket/505  http://search.cpan.org/~mschwern/Time-y2038-20100403/lib/Time/y2038.pm  https://github.com/schwern/y2038
 * **Possible Mentors:** Schwern?
 * **Details:** Make Parrot gracefully deal with dates in the far future, as well as past 2038. The date 2038 is important because that is when the unix epoch no longer will fit into a 32 bit integer.
