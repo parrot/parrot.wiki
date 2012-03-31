@@ -122,3 +122,19 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 * **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
 * **Details:** Create a security sandboxing system for Parrot so that each sandbox can have separate security settings and limitations. Sandboxes should be able to be created, executed and destroyed without affecting the rest of the process. Each sandbox may have different load and search paths, access to a completely separate list of classes, limited permissions, and insulation from other parts of the system.
 * **Expected Deliverables:** &lt;UNKNOWN, Please list what the deliverables will be&gt;
+
+### OpenCL bindings for Parrot
+
+* **Difficulty: <4/5>
+* **Links of Interest:  http://www.khronos.org/opencl/
+* **Possible Mentors: dukeleto
+* **Details: OpenCL is the first open, royalty-free standard for cross-platform and parallel programming, mostly for Graphical Processing Units (GPUs). Parrot would like bindings to OpenCL, which will allow high-performance computing from Parrot languages. This will have far-reaching potential for scientific computing, cryptography, number theory and any computationally intensive tasks.
+* **Expected Deliverables: OpenCL is a large standard, this GSoC project will be confined to providing the smallest set of bindings to OpenCL that can be built up. Most likely, access to integer calculations should be done. More details to follow. 
+
+### Refactor PL/Parrot to use the new Parrot Embed API
+
+* **Difficulty: 4/5
+* **Links of Interest:  http://pl.parrot.org,  https://github.com/parrot/parrot/tree/master/src/embed,  https://github.com/parrot/parrot/blob/master/docs/embed_new.pod
+* **Possible Mentors: dukeleto, Whiteknight
+* **Details: PL/Parrot embeds Parrot Virtual Machine into PostgreSQL. It was written before the new Parrot embed API was written, which has a much nicer interface. This project will consist of refactoring the PL/Parrot codebase to use the new API. In the process of converting to the new embed API, many bugs in PL/Parrot will be fixed, since PL/Parrot inherits many bugs from the old embed API.
+* **Expected Deliverables: A new implementation of PL/Parrot that uses the new embed API. The PL/Parrot and PL/Perl6 test suite should pass, more tests should be added, and developer docs should be written so that it is easier for other developers to contribute to PL/Parrot.
