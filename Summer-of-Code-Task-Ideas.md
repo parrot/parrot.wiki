@@ -15,6 +15,14 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 * **Expected Deliverables:** &lt;UNKNOWN, Please list what the deliverables will be&gt;
 
 
+### Update parrot-libgit2 to libgit2 0.16
+* **Difficulty:** 4/5
+* **Links of Interest:**
+    * [parrot-libgit2](https://github.com/letolabs/parrot-libgit2)
+    * [Winxed Unicorns](http://labs.leto.net/2011/11/15/parrot-libgit2-winxed-unicorns.html)
+* **Possible Mentors:** dukeleto
+* **Details:**
+* **Expected Deliverables:**
 
 ### PACT Bytecode Layer
 
