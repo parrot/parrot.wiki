@@ -84,7 +84,7 @@ When adding a new idea or modifying one, try to follow the existing format. Here
   * https://github.com/Whiteknight/jaesop
   * http://whiteknight.github.com/2011/09/03/jaesop_stage_0_progress.html
   * http://whiteknight.github.com/2012/02/15/gsoc_season_starting.html
-* **Possible Mentors:** Whiteknight
+* **Possible Mentors:** Whiteknight, lucian
 * **Details:** Jaesop is a Javascript-on-Parrot compiler project that uses node.js to bootstrap the compiler infrastructure. The compiler itself is mostly written in JavaScript, with a bootstrapping "stage 0" to compile JS code into an intermediate form using the Parrot-friendly Winxed language. A "stage 1" of the compiler will use stage 0 to compile itself, the result being a compiler for JavaScript, written in Javascript, running on Parrot. Work to improve the runtime library of stage 0 to enable bootstrapping (especially improvements to the regexes and other built-in types) will be required.
 * **Expected Deliverables:** A working stage 1 compiler for (a subset of) JavaScript, which runs on Parrot.
 
