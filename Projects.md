@@ -65,12 +65,6 @@ Project sizes:
 </tr>
 
 <tr>
-<td>Green threads</td>
-<td>Small</td>
-<td>Implement green threads in Parrot (partially done in a GSoC 2010 project).</td>
-</tr>
-
-<tr>
 <td><a href="https://github.com/parrot/parrot/wiki/IO-Subsystem-Tasklist">I/O improvements</a></td>
 <td>Large</td>
 <td>Implement asynchronous I/O operations. May require threading improvements first.</td>
