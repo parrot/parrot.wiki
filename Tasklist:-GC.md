@@ -9,3 +9,7 @@ Parrot might like to have a copying/compacting GC at some point. See https://git
 ### Ordered Destruction
 
 See https://github.com/parrot/parrot/issues/625 for more details.
+
+### Sweep-Free GC
+
+https://github.com/parrot/parrot/issues/686
