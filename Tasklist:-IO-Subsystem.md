@@ -1,21 +1,35 @@
 This page details all the necessary improvements to Parrot's I/O subsystem that need to be made. If you work on any of these tasks, make sure you remove it from the list when you're done.
 
-## I/O PMC's
+## Major Refactor
+
+Here are some details of a major refactor proposed by Whiteknight which will probably be pursued soon:
+
+* Refactor IO-related codepaths to use a new `io_vtable` for dispatching operations to the subsystem API
+* Refactor out a buffering API, which can take vtable function pointers for type-agnostic buffering on separate input/output streams.
+* Start separating out Pipe and FileHandle logic, though do not modify the user-facing interfaces at all.
+* Possible create a new Pipe PMC, to expose the new pipe interface without removing those features from FileHandle (yet).
+
+### Related TO-DO items
+
+These are some older TODO items which will be covered by this refactor:
 
 * Make it possible to use separate input and output buffering. Input buffering is needed for `readline()` and `peek()`, but sockets or pipes usually don't use output buffering.
 * Separate pipe-related logic out of `FileHandle`. Create a `Pipe` PMC type. Alternatively, we could deprecate opening pipes to external commands via `FileHandle` PMC's.
-* Create a `Select` PMC, maybe have a look at [libevent](http://www.monkey.org/~provos/libevent).
-* Move buffering logic from `FileHandle` and `StringHandle` to `Handle`. Be able to inherit it from all other PMC types. Include buffering-related `ATTR`'s, `METHOD_buffer_type()`, and `METHOD_buffer_size()`. We should keep the buffering logic at a C-level. All that is needed for now is to pass the buffering functions a pair of read/write callbacks for files and sockets (e.g. `recv()` and `send()`).
-* Move encoding logic (`METHOD_encoding()`, `ATTR_encoding()`, etc.) from `StringHandle` and `FileHandle` to `Handle`. Be able to inherit it from all other PMC types. The encoding logic is encapsulated in the string code quite well now, so we should have the `StringHandle` PMC handle encodings on its own. Only the encoding attribute should be shared.
-* Unify logic wherever possible so multiple I/O types can share.
-* Use `GET_ATTR` macros in *src/io/filehandle.c* so all functions will be able to handle subclasses.
-
-## I/O API
-
+* Move buffering logic from `FileHandle` and `StringHandle` to `Handle`. Be able to inherit it from all other PMC types. Include buffering-related `ATTR`'s, `METHOD_buffer_type()`, and `METHOD_buffer_size()`. We should keep the buffering logic at a C-level. All that is needed for now is to pass the buffering functions a pair of read/write callbacks for files and sockets (e.g. `recv()` and `send()`). (Also, maybe add a flag to the buffer_type and buffer_size methods to specify whether this is for input-only or output-only or both,  (default)).
 * Modify I/O API so that it doesn't call `PCCINVOKE()`. Method calls on I/O PMC's should call the API functions, not the other way around.
+* Unify logic wherever possible so multiple I/O types can share.
 * Unify the codepaths for `Socket` and `Pipe` into the I/O API. Refactor the I/O API to be more unified.
 * Add externally-visible socket functions *src/io/socket_&#42;.c* to *src/io/api.c*.
-* Rename `Parrot_io_new_pmc` to `Parrot_io_new_filehandle_pmc()`.
+* Extract a sane buffering API.
+* Cleanup `Parrot_io_write()`, `Parrot_io_puts()`, `Parrot_io_putps()`. Unify where possible and remove duplicate code.
+* Add *src/io/pipe.c* and *src/io/stringhandle.c* files for type-specific logic similar to *src/io/filehandle.c*.
+* Make sure the functions in *src/io/buffer.c* will work with all buffer-enabled PMC's.
+* Move `src/io/filehandle.c:Parrot_io_clear_buffer()` to *src/io/buffer.c*.
+
+### Unnecessary TODO Items
+
+Here are a list of previously-mentioned TODO items which become unnecessary in this refactor:
+
 * Add `Pipe` and `Socket` logic to `Parrot_io_open. Call `Parrot_io_open()` from the `open()` method of each
 * Add `Pipe` and `Socket` logic to `Parrot_io_close()`.
 * Add `Pipe` and `Socket` logic to `Parrot_io_is_closed()`.
@@ -23,19 +37,23 @@ This page details all the necessary improvements to Parrot's I/O subsystem that 
 * Add `Pipe` and `Socket` logic to `Parrot_io_reads()`.
 * Add `Pipe` and `Socket` logic to `Parrot_io_readline()`.
 * Error handling: figure out what happens if an unsuitable PMC is passed to `Parrot_io_seek()`, `Parrot_io_tell()`, `Parrot_io_eof()`, and `Parrot_io_is_tty()`.
-* Extract a sane buffering API.
-* Cleanup `Parrot_io_write()`, `Parrot_io_puts()`, `Parrot_io_putps()`. Unify where possible and remove duplicate code.
+* Use `GET_ATTR` macros in *src/io/filehandle.c* so all functions will be able to handle subclasses.
+
+
+## I/O PMC's
+
+* Move encoding logic (`METHOD_encoding()`, `ATTR_encoding()`, etc.) from `StringHandle` and `FileHandle` to `Handle`. Be able to inherit it from all other PMC types. The encoding logic is encapsulated in the string code quite well now, so we should have the `StringHandle` PMC handle encodings on its own. Only the encoding attribute should be shared.
+
+## I/O API
+
+* Rename `Parrot_io_new_pmc` to `Parrot_io_new_filehandle_pmc()`.
  
 ## Misc Cleanup
 
-* Add *src/io/pipe.c* and *src/io/stringhandle.c* files for type-specific logic similar to *src/io/filehandle.c*.
-* Make sure the functions in *src/io/buffer.c* will work with all buffer-enabled PMC's.
 * Evaluate `Parrot_io_make_offset()`, `Parrot_io_make_offset32()`, and `Parrot_io_make_offset_pmc()`. If they do not need to be in *src/io/api.c*, move them elsewhere, possibly *src/io/filehandle.c*.
 * Make `print()` and `say()` stringify the same way (see http://rt.perl.org/rt3/Ticket/Display.html?id=55196).
 * Change `fprintf()` to `Parrot_io_fprintf()` where relevant.
 * The `%s` conversion specification in the `printf()`-like functions do not handle null C strings well.
-* Optimize where possible.
-* Move `src/io/filehandle.c:Parrot_io_clear_buffer()` to *src/io/buffer.c*.
 * Move `src/io/filehandle.c:Parrot_io_is_encoding()` to *src/io/core.c*.
 * Rename `PARROT_NET_DEVEL` to `PARROT_NETWORKING_SUPPORT` (see TT #534).
 
@@ -50,11 +68,9 @@ Following are various I/O related RT tickets:
 
 ## Ideas
 
-* Create `StreamDescriptor` PMC to abstract away system-dependent I/O descriptors. This would allow `FileHandle` and `Socket` PMC's to be subclassed more easily.
 * Create a `StreamBuffer` PMC to abstract away buffering details. This would allow `FileHandle` and `Socket` PMC's to be subclassed more easily and give all I/O types easy access to buffering.
 * `Parrot_io_printf()` should output to Parrot's standard output PMC, not `stdout`.
 * `Parrot_io_eprintf()` should output to Parrot's standard error PMC, not `stderr`.
-* Create an `OSHandle` PMC that `FileHandle` and `Socket` can inherit from (but not `StringHandle`).
 * Deprecate the current pipe API and create an `OSProcess` PMC that works like this (see [IPC::Open3](https://metacpan.org/module/IPC::Open3)).
 
 ```
@@ -91,3 +107,6 @@ r_handle = proc.'stdout'()
 * Added a `close() and `disconnect() method to the `Socket` PMC.
 * Added an improved file-like API to the `Socket` PMC (`open()`, `close()`, `readline()`, etc). Internally, these methods should direct to similar functions in *src/io/api.c*.
 * Moved `METHOD_get_fd()` from `FileHandle` to `Handle` so that it can be inherited by `Socket`, `Pipe`, etc.
+* Create an `OSHandle` PMC that `FileHandle` and `Socket` can inherit from (but not `StringHandle`).
+* Create a `Select` PMC, maybe have a look at [libevent](http://www.monkey.org/~provos/libevent). (It's a dynpmc)
+* Create `StreamDescriptor` PMC to abstract away system-dependent I/O descriptors. This would allow `FileHandle` and `Socket` PMC's to be subclassed more easily. (Mostly done as 'Handle' PMC)
