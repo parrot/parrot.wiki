@@ -1,5 +1,9 @@
 ## Current TODO Items
 
+### Fix threading bugs
+
+See tickets GH #880 and GH #875. 
+
 ## Wishlist Items and Proposals
 
 ### Copying/Compacting GC
