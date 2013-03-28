@@ -16,6 +16,21 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 * **Details:** &lt;NONE, add details inline, or link to a page that has them&gt;
 * **Expected Deliverables:** &lt;UNKNOWN, Please list what the deliverables will be&gt;
 
+### Refactor PL/Parrot to use the new Parrot Embed API
+
+* **Difficulty: 4/5
+* **Links of Interest:  http://pl.parrot.org,  https://github.com/parrot/parrot/tree/master/src/embed,  https://github.com/parrot/parrot/blob/master/docs/embed_new.pod
+* **Possible Mentors: dukeleto, Whiteknight
+* **Details: PL/Parrot embeds Parrot Virtual Machine into PostgreSQL. It was written before the new Parrot embed API was written, which has a much nicer interface. This project will consist of refactoring the PL/Parrot codebase to use the new API. In the process of converting to the new embed API, many bugs in PL/Parrot will be fixed, since PL/Parrot inherits many bugs from the old embed API.
+* **Expected Deliverables: A new implementation of PL/Parrot that uses the new embed API. The PL/Parrot and PL/Perl6 test suite should pass, more tests should be added, and developer docs should be written so that it is easier for other developers to contribute to PL/Parrot.
+
+### GNU Scientific Library (GSL) bindings for Parrot
+
+* **Difficulty: <3/5>**
+* **Links of Interest:**  http://www.gnu.org/software/gsl/  http://search.cpan.org/~leto/Math-GSL/
+* **Possible Mentors:** ?
+* **Details:** This project can be thought of as porting a subset Math::GSL to Parrot.
+* **Expected Deliverables: **There are many GSL subsystems, so this project should focus on binding to Special Function, Random Distributions and Cumulative Distribution Functions (CDFs), which have the simplest function signatures. Deliverables will be the implementation, examples, docs and tests. 
 
 ### Update parrot-libgit2 to libgit2 latest release
 * **Difficulty:** 4/5
@@ -143,21 +158,6 @@ Ability to use parrot-libgit2 with the latest stable release of libgit2.
 * **Details:** OpenCL is the first open, royalty-free standard for cross-platform and parallel programming, mostly for Graphical Processing Units (GPUs). Parrot would like bindings to OpenCL, which will allow high-performance computing from Parrot languages. This will have far-reaching potential for scientific computing, cryptography, number theory and any computationally intensive tasks.
 * **Expected Deliverables:** OpenCL is a large standard, this GSoC project will be confined to providing the smallest set of bindings to OpenCL that can be built up. Most likely, access to integer calculations should be done. More details to follow. 
 
-### Refactor PL/Parrot to use the new Parrot Embed API
-
-* **Difficulty: 4/5
-* **Links of Interest:  http://pl.parrot.org,  https://github.com/parrot/parrot/tree/master/src/embed,  https://github.com/parrot/parrot/blob/master/docs/embed_new.pod
-* **Possible Mentors: dukeleto, Whiteknight
-* **Details: PL/Parrot embeds Parrot Virtual Machine into PostgreSQL. It was written before the new Parrot embed API was written, which has a much nicer interface. This project will consist of refactoring the PL/Parrot codebase to use the new API. In the process of converting to the new embed API, many bugs in PL/Parrot will be fixed, since PL/Parrot inherits many bugs from the old embed API.
-* **Expected Deliverables: A new implementation of PL/Parrot that uses the new embed API. The PL/Parrot and PL/Perl6 test suite should pass, more tests should be added, and developer docs should be written so that it is easier for other developers to contribute to PL/Parrot.
-
-### GNU Scientific Library (GSL) bindings for Parrot
-
-* **Difficulty: <3/5>**
-* **Links of Interest:**  http://www.gnu.org/software/gsl/  http://search.cpan.org/~leto/Math-GSL/
-* **Possible Mentors:** ?
-* **Details:** This project can be thought of as porting a subset Math::GSL to Parrot.
-* **Expected Deliverables: **There are many GSL subsystems, so this project should focus on binding to Special Function, Random Distributions and Cumulative Distribution Functions (CDFs), which have the simplest function signatures. Deliverables will be the implementation, examples, docs and tests. 
 
 ### TapTinder
 
