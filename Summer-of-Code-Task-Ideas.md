@@ -28,7 +28,7 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 
 * **Difficulty: <3/5>**
 * **Links of Interest:**  http://www.gnu.org/software/gsl/  http://search.cpan.org/~leto/Math-GSL/
-* **Possible Mentors:** ?
+* **Possible Mentors:** dukeleto
 * **Details:** This project can be thought of as porting a subset Math::GSL to Parrot.
 * **Expected Deliverables: **There are many GSL subsystems, so this project should focus on binding to Special Function, Random Distributions and Cumulative Distribution Functions (CDFs), which have the simplest function signatures. Deliverables will be the implementation, examples, docs and tests. 
 
