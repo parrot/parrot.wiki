@@ -22,7 +22,9 @@ When adding a new idea or modifying one, try to follow the existing format. Here
     * [Winxed Unicorns](http://letolabs.com/2011/11/15/parrot-libgit2-winxed-unicorns.html)
 * **Possible Mentors:** dukeleto
 * **Details:**
+This code allows any Parrot language to programatically interact with Git repositories with the new libgit2 library. The code already exists, but has not been updated to the latest libgit2 release.
 * **Expected Deliverables:**
+Ability to use parrot-libgit2 with the latest stable release of libgit2.
 
 ### PACT Bytecode Layer
 
