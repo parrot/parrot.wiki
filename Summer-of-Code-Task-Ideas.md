@@ -35,6 +35,7 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 ### Update parrot-libgit2 to libgit2 latest release
 * **Difficulty:** 4/5
 * **Links of Interest:**
+    * [libgit2](http://libgit2.github.com)
     * [parrot-libgit2](https://github.com/letolabs/parrot-libgit2)
     * [Winxed Unicorns](http://letolabs.com/2011/11/15/parrot-libgit2-winxed-unicorns.html)
 * **Possible Mentors:** dukeleto
