@@ -1,4 +1,4 @@
-Put ideas for GSoC 2012 Projects here. Difficulty values are estimates, sometimes uninformed, on the scale of 1-5 where 1 is considered the easiest and 5 is considered the hardest to complete. These are only base-line estimates. A project proposal may opt to alter the scope of the project to make it more or less difficult to complete successfully. A successful project is one which can be completed and merged (if necessary) before or shortly following the end of the GSoC program.
+Put ideas for GSoC 2013 Projects here. Difficulty values are estimates, sometimes uninformed, on the scale of 1-5 where 1 is considered the easiest and 5 is considered the hardest to complete. These are only base-line estimates. A project proposal may opt to alter the scope of the project to make it more or less difficult to complete successfully. A successful project is one which can be completed and merged (if necessary) before or shortly following the end of the GSoC program.
 
 Note that these project ideas are only suggestions. Students may propose ideas which are not listed here, or which are only loosely based on ideas mentioned here, and those proposals will be given full consideration.
 
@@ -15,11 +15,11 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 * **Expected Deliverables:** &lt;UNKNOWN, Please list what the deliverables will be&gt;
 
 
-### Update parrot-libgit2 to libgit2 0.16
+### Update parrot-libgit2 to libgit2 latest release
 * **Difficulty:** 4/5
 * **Links of Interest:**
     * [parrot-libgit2](https://github.com/letolabs/parrot-libgit2)
-    * [Winxed Unicorns](http://labs.leto.net/2011/11/15/parrot-libgit2-winxed-unicorns.html)
+    * [Winxed Unicorns](http://letolabs.com/2011/11/15/parrot-libgit2-winxed-unicorns.html)
 * **Possible Mentors:** dukeleto
 * **Details:**
 * **Expected Deliverables:**
