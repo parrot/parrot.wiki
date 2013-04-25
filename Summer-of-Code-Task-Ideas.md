@@ -32,7 +32,7 @@ When adding a new idea or modifying one, try to follow the existing format. Here
 * **Details:** This project can be thought of as porting a subset Math::GSL to Parrot.
 * **Expected Deliverables: **There are many GSL subsystems, so this project should focus on binding to Special Function, Random Distributions and Cumulative Distribution Functions (CDFs), which have the simplest function signatures. Deliverables will be the implementation, examples, docs and tests. 
 
-### Update parrot-libgit2 to libgit2 latest release
+### Update parrot-libgit2 to libgit2 latest release (TAKEN)
 * **Difficulty:** 4/5
 * **Links of Interest:**
     * [libgit2](http://libgit2.github.com)
@@ -119,7 +119,7 @@ Ability to use parrot-libgit2 with the latest stable release of libgit2.
 * **Details:** The Parrot-Linear-Algebra project (PLA) is a library for adding matrix and vector support to Parrot. It currently provides native matrix object types and bindings to the venerable BLAS library. BLAS primarily provides optimized implementations of matrix operations such as "Y = aX + b" and "A = BC + xD". For more complicated matrix operations such as calculating determinants and eigenvalues, transformations and decompositions and other operations of interest, the library LAPACK should be used. The goal for this task is to provide bindings to LAPACK either built-in to PLA or fully compatible with PLA.
 * **Expected Deliverables:** Working LAPACK bindings and example code showing eigenvalue/eigenvector calculations and at least one useful transformation or decomposition.
 
-### Improve Web UI of app-parrot-create
+### Improve Web UI of app-parrot-create (TAKEN)
 
 * **Difficulty:** 2/5
 * **Links of Interest:** 
