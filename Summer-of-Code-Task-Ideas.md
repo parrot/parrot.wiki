@@ -6,6 +6,9 @@ Note that these project ideas are only suggestions. Students may propose ideas w
 
 When adding a new idea or modifying one, try to follow the existing format. Here's a template that you can copy+paste to insert a new idea:
 
+Ideas with the work TAKEN below mean that a student is actively working on a proposal for
+that idea. You can also do that, but we can only accept one proposal per project, so please
+consider writing a proposal for another idea.
 
 
 ### &lt;New Project Idea (Copy this template)&gt;
