@@ -53,8 +53,8 @@ Ability to use parrot-libgit2 with the latest stable release of libgit2.
 * **Links of Interest:** 
   * [Introspection, Disasembly and PACT (GSOC)](http://whiteknight.github.com/2012/02/21/gsoc_idea_pact.html)
   * [PACT github](https://github.com/parrot/PACT)
-* **Possible Mentors:** Whiteknight
-* **Details:** In short, develop a set of classes that can be assembled to and disassembled from a Parrot ByteCode (PBC) file.  In detail, see the links above.  Note that some of the other ideas listen below refer to this task.
+* **Possible Mentors:** Whiteknight, benabik
+* **Details:** In short, develop a set of classes that can be assembled to and disassembled from a Parrot ByteCode (PBC) file.  In detail, see the links above.  Note that some of the other ideas listen below refer to this task.  (Note: the disassembly portion is largely functional, so there's a distinct head start there.)
 * **Expected Deliverables:** A set of classes to represent a bytecode file and the infrastructure to convert to/from PBC files.
 
 
@@ -63,7 +63,7 @@ Ability to use parrot-libgit2 with the latest stable release of libgit2.
 
 * **Difficulty:** 3/5
 * **Links of Interest:** &lt;NONE, please add some&gt;
-* **Possible Mentors:** Whiteknight
+* **Possible Mentors:** Whiteknight, benabik
 * **Details:** Write a replacement for PASM, implemented in Winxed.  The format should be extremely simple to parse and generate, and mirror the PBC format extremely closely.  This may be done in combination with the PACT Bytecode classes above.
 * **Expected Deliverables:** A complete compiler able to generate at least simple PBC files from the new assembly format.
 
@@ -73,7 +73,7 @@ Ability to use parrot-libgit2 with the latest stable release of libgit2.
 
 * **Difficulty:** 4/5
 * **Links of Interest:** https://github.com/parrot/PACT
-* **Possible Mentors:** &lt;UNKNOWN, please volunteer!&gt;
+* **Possible Mentors:** benabik
 * **Details:** Write a framework to allow a compiler to generate code without worrying about details such as register allocation or bytecode positions by instead generating a control flow graph that refers to variables by name and positions in code as references to blocks.  A solid understanding of compilers is required.  The desired target to compile the CFGs to is the PACT Bytecode Layer above.
 * **Expected Deliverables:** A set of classes that can represent a program as a control flow graph and compile it to the PACT Bytecode Layer mentioned above.
 
@@ -83,7 +83,7 @@ Ability to use parrot-libgit2 with the latest stable release of libgit2.
 
 * **Difficulty:** 3-5/5
 * **Links of Interest:** https://github.com/perl6/nqp
-* **Possible Mentors:** Whiteknight
+* **Possible Mentors:** Whiteknight, benabik
 * **Details:** This is listed as a varying difficulty task due to the broad scope.  The easier end of this idea is simply to have enough framework in Parrot that 6model objects can be built using only core Parrot.  The high end is to have the core use the 6model framework more natively.
 * **Expected Deliverables:** A branch, ready to merge to master, that adds the new "6model" object model to core Parrot.  Must include tests.
 
