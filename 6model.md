@@ -10,3 +10,7 @@ implementation of a bunch of OO-ish stuff. In reality, it's a bunch of building 
 your language's view of OO. 
 
 > jnthn: Well, the PMCs become real objects part is important too :)
+
+latest work is in branch `rurban/6model`. It still needs a bit of work.
+
+
