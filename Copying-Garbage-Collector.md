@@ -1,3 +1,6 @@
+Summary: Best algo against fragmentation, extremely fast (one-pass only), needs double memory.
+Esp. Cheney's Two-Finger variant is desirable. potion/p2 uses that and has a medium gc time of 4ms for medium sized heaps; i.e. real-time. But for guaranteed real-time you'd need to pause the GC, and this is not possible with a Copying collector, only Mark & Sweep.
+
 The following is an excerpt from *Garbage Collection: Algorithms for Automatic Dynamic Memory Management* by Richard Jones and Rafael Sims. For a further discussion of the copying garbage collector, see [TT #616](http://trac.parrot.org/parrot/ticket/616).
 
 The basic concept of a copying collector is that the heap is divided into two equal semi-spaces, one of which contains the current data and the other obsolete data. The Garbage Collection phase starts by flipping the roles of the two semi-spaces. The collector then scans the active data in the old semi-space, `Fromspace`, copying each live cell into the new semi-space, `Tospace`. On completion of the collection phase, `Tospace` contains all the active data and `Fromspace` is effectively abandoned.
