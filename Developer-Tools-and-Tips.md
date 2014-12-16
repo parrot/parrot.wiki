@@ -11,4 +11,4 @@ There is a Valgrind suppression file at `tools/dev/parrot.supp` for running Parr
 ### OS X
 General tips for debugging on OS X:  http://developer.apple.com/technotes/tn2004/tn2124.html
 
-Use `parrot_old`, which links the libparrot statically.
+Use `parrot_old`, which links to libparrot.a statically. So gdb will resolve all symbols properly.
