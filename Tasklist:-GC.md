@@ -1,8 +1,6 @@
 ## Current TODO Items
 
-### Fix threading bugs
-
-See tickets GH #880 and GH #875. 
+Fix ms, ms2 and inf for strings. See the `t/stress/gc.t` tests.
 
 ## Wishlist Items and Proposals
 
