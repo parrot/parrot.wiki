@@ -1,10 +1,12 @@
 # Summary
 
-Best algo against fragmentation, extremely fast (one-pass only), needs double memory.
+Best algo against fragmentation, extremely fast (one-pass only), but needs double memory.
 
 Esp. Cheney's Two-Finger variant is desirable. potion/p2 uses that and has a medium gc time of 4ms for medium sized heaps; i.e. real-time. But for guaranteed real-time you'd need to pause the GC, and this is not possible with a Copying collector, only Mark & Sweep.
 
 ----
+
+# "Garbage Collection: Algorithms for Automatic Dynamic Memory Management"
 
 The following is an excerpt from *Garbage Collection: Algorithms for Automatic Dynamic Memory Management* by Richard Jones and Rafael Sims. For a further discussion of the copying garbage collector, see [TT #616](http://trac.parrot.org/parrot/ticket/616).
 
