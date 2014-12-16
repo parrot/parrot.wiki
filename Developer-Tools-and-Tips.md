@@ -2,6 +2,10 @@
 
 To run all tests under valgrind use `make test VALGRIND=valgrind`, i.e. using memcheck. For helgrind or another tool you need to create a helper script and pass this to the VALGRIND setting.
 
+    ~/bin/helgrind:
+    #!/bin/sh
+    valgrind --tool=helgrind $@
+
 See the helper `tools/dev/vgp`, `tools/dev/vgp_darwin` and `tools/dev/vgp_old` to test single scripts.
 
 There is a Valgrind suppression file at `tools/dev/parrot.supp` for running Parrot under Valgrind.
