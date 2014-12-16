@@ -1,3 +1,5 @@
+gms, the default generational collector is stable and bug-free, but not the fastest.
+
 ## Current TODO Items
 
 Fix ms, ms2 and inf for strings. See the `t/stress/gc.t` tests.
