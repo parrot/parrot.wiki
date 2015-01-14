@@ -17,6 +17,7 @@ See https://github.com/parrot/parrot/issues/625 for more details.
 ### Sweep-Free GC
 
 https://github.com/parrot/parrot/issues/686
+http://trac.parrot.org/parrot/wiki/GCSweepFreeImplementation
 
 ### Real-Time GC for embedded and real-time systems
 
