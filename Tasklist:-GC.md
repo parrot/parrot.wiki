@@ -20,13 +20,11 @@ https://github.com/parrot/parrot/issues/686
 
 ### Real-Time GC for embedded and real-time systems
 
-Parrot works on RTEMS. I am not sure how our garbage collector
-interacts with the real-time-ness of RTEMS, though. It probably needs to be
-shut off currently (parrot -G), to retain realtime characteristics. I have been
-doing research on realtime gc algorithms, there are a few implemented
-on the JVM, JeRTY VM and Jikes RVM. The "Tortured History
-of Real-Time Garbage Collectors" also seems like an interesting read.
+Parrot works on RTEMS. For a real-time system the GC needs to be incremental. 
+Stop after it's allowed timeframe, save it's state and resume from there with
+the next GC cycle.
 
+Other links:
 http://leto.net/dukeleto.pl/2009/11/realtime-embedded-parrots.html
 http://developers.sun.com/learning/javaoneonline/2007/pdf/TS-2901.pdf
 http://www.computer.org/portal/web/csdl/doi/10.1109/ISORC.2005.45
