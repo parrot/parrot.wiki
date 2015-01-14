@@ -12,6 +12,7 @@ Parrot might like to have a copying/compacting GC at some point. See https://git
 
 ### Ordered Destruction
 
+I.e. separate .destroy from .finalize VTABLE entries
 See https://github.com/parrot/parrot/issues/625 for more details.
 
 ### Sweep-Free GC
