@@ -82,9 +82,9 @@ values explanation:
 |=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
 |c     |        |        |         |         |      |     |     |      |     |      |
 |uc    |        |        |         |         |      |     |     |      |     |      |
-|s     |        |        |         |         |      |     |     |      |     |      |
+|s     | X      |        |         |         |      |     |     |      |     |      |
 |us    |        |        |         |         |      |     |     |      |     |      |
-|i     |        |        |         |         |      |     |     |      |     |      |
+|i     | X      | X      |         | X       | X    |     |     |      |     |      |
 |ui    |        |        |         |         |      |     |     |      |     |      |
 |l     |        |        |         |         |      |     |     |      |     |      |
 |ul    |        |        |         |         |      |     |     |      |     |      |
