@@ -82,16 +82,16 @@ values explanation:
 |=type |=exists |=ld/sto |=convert |=bitwise |=math |=cmp |=ret |=call |=imm |=ovfl
 |c     |        |        |         |         |      |     |     |      |     |      |
 |uc    |        |        |         |         |      |     |     |      |     |      |
-|s     | X      |        |         |         |      |     |     |      |     |      |
+|s     | x      |        |         |         |      |     |     |      | x   |      |
 |us    |        |        |         |         |      |     |     |      |     |      |
-|i     | X      | X      |         | X       | X    |     |     |      |     |      |
-|ui    |        |        |         |         |      |     |     |      |     |      |
-|l     |        |        |         |         |      |     |     |      |     |      |
-|ul    |        |        |         |         |      |     |     |      |     |      |
+|i     | x      | x      | x       | x       | x    | x   |     |      |     |      |
+|ui    | x      | x      | x       | x       | x    | x   |     |      |     |      |
+|l     | x      | x      | x       | x       | x    | x   |     |      |     |      |
+|ul    | x      | x      | x       | x       | x    | x   |     |      |     |      |
 |q     |        |        |         |         |      |     |     |      |     |      |
 |uq    |        |        |         |         |      |     |     |      |     |      |
-|f     |        |        |         |         |      |     |     |      |     |      |
-|d     |        |        |         |         |      |     |     |      |     |      |
+|f     | x      | x      | x       |         | x    | x   |     |      |     |      |
+|d     | x      | x      | x       |         | x    | x   |     |      |     |      |
 |void* |        |        |         |         |      |     |     |      |     |      |
 
 
